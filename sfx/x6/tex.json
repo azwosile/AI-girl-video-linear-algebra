@@ -1,0 +1,11 @@
+{
+  "ab25": "A = \\begin{pmatrix} I_2 & O \\\\ O & \\begin{matrix}3 & 1 \\\\ 1 & 3\\end{matrix} \\end{pmatrix}, \\quad B = \\begin{pmatrix} 0 & 0 \\\\ 0 & 0 \\\\ 5 & -1 \\\\ 3 & 3 \\end{pmatrix}",
+  "inv25": "\\begin{pmatrix} 3 & 1 \\\\ 1 & 3 \\end{pmatrix}^{-1} = \\frac{1}{8} \\begin{pmatrix} 3 & -1 \\\\ -1 & 3 \\end{pmatrix}",
+  "x25": "X = \\begin{pmatrix} 0 & 0 \\\\ 0 & 0 \\\\ \\tfrac{3}{2} & -\\tfrac{3}{4} \\\\ \\tfrac{1}{2} & \\tfrac{5}{4} \\end{pmatrix}",
+  "au21": "A = \\begin{pmatrix} 1 & 1 & 2 \\\\ 0 & 1 & 1 \\\\ 0 & 2 & 2 \\end{pmatrix} \\longrightarrow U = \\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 1 \\\\ 0 & 0 & 0 \\end{pmatrix}",
+  "sub21": "N(A) = \\operatorname{Span}\\!\\left\\{\\!\\begin{pmatrix}-1\\\\-1\\\\1\\end{pmatrix}\\!\\right\\}, \\quad N(A^{T}) = \\operatorname{Span}\\!\\left\\{\\!\\begin{pmatrix}0\\\\-2\\\\1\\end{pmatrix}\\!\\right\\}",
+  "det18": "\\det M = \\begin{vmatrix} 1 & 1 & t \\\\ -1 & t & 1 \\\\ 1 & 1 & 2 \\end{vmatrix} = (t + 1)(2 - t)",
+  "var18": "\\beta_3 = +4,\\; t = 2 \\;\\Longrightarrow\\; S = \\operatorname{Span}\\{\\alpha_1, \\alpha_2\\}, \\quad S^{\\perp} = \\operatorname{Span}\\!\\left\\{\\!\\begin{pmatrix}1\\\\0\\\\-1\\end{pmatrix}\\!\\right\\}",
+  "paq": "P A Q = \\begin{pmatrix} 1 & -1 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & -2 & 1 \\end{pmatrix} A \\begin{pmatrix} 1 & 0 & -1 \\\\ 0 & 1 & -1 \\\\ 0 & 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}",
+  "rkineq": "\\operatorname{rank}(AB) \\le \\min\\{\\operatorname{rank}(A),\\, \\operatorname{rank}(B)\\}"
+}

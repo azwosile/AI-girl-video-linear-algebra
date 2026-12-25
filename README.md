@@ -5,8 +5,8 @@
 - **教材主线**：Leon《Linear Algebra with Applications》第 9 版；对照同济《线性代数》第六版与《学习辅导与习题全解》，章节顺序与记号差异由 GPT 在片中单独点出。
 - **画面**：3Blue1Brown 式几何动画，构成主义三色平涂剪纸视觉（[视觉规范](docs/视觉规范.md) v1 初定奶油纸底，v2 定稿为深色海报底 `#121010` + 奶油 `#F2E2C8` / 橙 `#E06A3A` 配色）。Canvas 2D、three.js、MathJax 共用一条 `renderAt(t)` 引擎时间轴，全项目仅保留一份渲染引擎。
 - **声音**：第 1–7 集与期中特别篇采用 GPT-SoVITS 本地克隆配音，第 8 集起接入 Fish Audio 高级模型配音；配音前经 `g2p_lint` 做发音审查，配音后逐句做 ASR（Paraformer）复核，字幕与朗读稿分开维护、逐句对应。
-- **规格与包装**：1920×1080 · 60 fps（同时提供 720p60），响度 −16 LUFS，内嵌章节标记；含片头、段落卡与片尾包装合成为单集完整成片，并在正片之外配套**期中特别篇**（75 分钟速成版 + 7 集真题精讲）。
-- **成片**：在 [Releases](https://github.com/azwosile/AI-girl-video-linear-algebra/releases) 下载（正片第 1–7 集 + 官网拓展第 8–9 集 + 期中特别篇速成版 + 期中特别篇 1–7）。
+- **规格与包装**：1920×1080 · 60 fps（同时提供 720p60），响度 −16 LUFS，内嵌章节标记；含片头、段落卡与片尾包装合成为单集完整成片，并在正片之外配套**期中特别篇**（75 分钟速成版 + 7 集真题精讲）与**期末特别篇速成版**（57 分钟，11 套真题 + 3 套模拟 + 同济四大核心演练）。
+- **成片**：在 [Releases](https://github.com/azwosile/AI-girl-video-linear-algebra/releases) 下载（正片第 1–7 集 + 官网拓展第 8–9 集 + 期中特别篇速成版与 1–7 + 期末特别篇速成版）。
 
 ## 成片下载
 
@@ -38,6 +38,14 @@
 | 期中特别篇 5 | 基、坐标与过渡矩阵 | [sp5](https://github.com/azwosile/AI-girl-video-linear-algebra/releases/tag/sp5) | 6 段 | `15:07` |
 | 期中特别篇 6 | 秩与 RREF 反推 | [sp6](https://github.com/azwosile/AI-girl-video-linear-algebra/releases/tag/sp6) | 7 段 | `20:24` |
 | 期中特别篇 7 | 判断题闪电战与整卷导航 | [sp7](https://github.com/azwosile/AI-girl-video-linear-algebra/releases/tag/sp7) | 3 段 | `11:19` |
+
+### 期末特别篇（全学期真题 + 同济核心演练）
+
+| 集数 | 内容 | Release | 段数 | 时长 |
+|---|---|---|---|---|
+| 期末速成版 | 期末速成版（11 套真题 + 3 套模拟 + 同济四大演练，12 张套路卡） | 本地成片已就绪（待发布 `sfx`） | 9 段 | `56:53` |
+
+> 期末速成版（`sfx/`）已 100% 完工（详见 [期末速成版制作报告](docs/特别篇_期末速成版_制作报告.md)）；分专题精讲 `sf1`–`sf7` 规划见 [特别篇_期末试卷讲解_制作计划.md](docs/特别篇_期末试卷讲解_制作计划.md)。
 
 每个 Release 均包含 4 个文件：`1080p60`（`AI-girl-LA-<tag>-1080p.mp4`）、`720p60`（`AI-girl-LA-<tag>-720p.mp4`，两者均内嵌章节标记），以及 `16:9` / `4:3` 封面（`AI-girl-LA-<tag>-cover-16x9.jpg`、`AI-girl-LA-<tag>-cover-4x3.jpg`）。
 
@@ -298,6 +306,22 @@
 | `08:41` | 7.3 附加题 |
 | `11:09` | 片尾 · 下一集预告 |
 
+**期末特别篇 · 速成版（`sfx` · 9 段 · `56:53`）**
+
+| 起点 | 章节 |
+|---|---|
+| `00:00` | 片头 |
+| `00:05` | 开场 · 11 年期末真题热力图与救命地图 |
+| `03:01` | 线性变换 · 核、像、基下矩阵与相似 |
+| `10:22` | 正交补、Gram–Schmidt 与 QR 分解 |
+| `16:25` | 最小二乘与数据拟合 |
+| `21:40` | 特征值、对角化与矩阵高次幂 |
+| `27:08` | 实对称二次型、正定与同济配方法演练 |
+| `35:15` | 期中高频回炉与同济矩阵等价标准形 |
+| `42:16` | 五大高频证明母题压轴 |
+| `49:18` | 判断填空 12 题闪电战与考前十二条 |
+| `56:48` | 片尾 · 期末加油 |
+
 </details>
 
 ## 目录结构
@@ -351,7 +375,7 @@ AI娘线性代数课/
 ├─ sp/                       特别篇公用组件（common.js）、原题裁切表（exam_crops.json）与讲稿/验算脚本（script/）
 ├─ spx/                      期中特别篇速成版工程（x0/–x8/、verify.py、_exp/ 等）
 ├─ sp1/ … sp7/               期中特别篇 1–7 工程（各集含 s1/–sN/ 分段；sp6/ 另有 kit.js）
-├─ sfx/                      期末特别篇速成版试点台词与数学验算目录（x0/、x1/）
+├─ sfx/                      期末特别篇速成版完整工程（x0/–x8/、common.js；已于 Colab 双节点渲染并无损封装 `56:53` 成片）
 ├─ ae/                       After Effects 包装工程与脚本（spx_title.aep、ep_pack_build.js、sp_pack_build.js；out/spx_title.mp4 为忽略产物未入库）
 ├─ ep/                       单集包装合成脚本与章节元数据（ep_split.py / .json、sp_compose.py / .json、ep*_meta.txt、sp*_meta.txt、spx_meta.txt、wm.png）
 ├─ covers/                   封面底图（art/，当前仅存 ep05–ep07、sp6–sp7 共 5 张；ep01–ep04、spx、sp1–sp5 原始底图未入库，成品均在 docs/covers/）与合成脚本（make_covers.py、interim_art.py）
@@ -401,7 +425,7 @@ python ep/ep_split.py 5                      # 正片第 1–7 集；特别篇 1
 python tools/gh_release.py ep5               # 支持 --skip-missing；省略 tag 时处理全部 15 个
 ```
 
-> **后续制作规划说明**：第 8–9 章、同济与进阶补遗篇及期末特别篇等后续新增内容，当前仅完成规划文档与试点台词/数学验算（`ch08/`、`sp_sup/`、`sfx/`）；后续正式制作时**配音环节待更换新声线，视频渲染迁移至 Colab 执行**。
+> **后续制作与管线说明**：第 8 集（迭代法，34:26）、第 9 集（规范形与若尔当标准形，32:23，全 9 章完结）与期末特别篇速成版（`sfx`，56:53）均已完成全流程升级落地（Fish Audio 高级模型配音 + Paraformer-large 全量 ASR 复检 + 构成主义新版立绘 + Google Colab 云端渲染）；后续同济与进阶补遗篇（`sp_sup/`）及期末分专题精讲（`sf1`–`sf7`）将沿用同一管线。
 
 主要依赖：GPT-SoVITS v2Pro、funasr + pypinyin（ASR）、sympy（数学验算）、FFmpeg、Node.js（`mathjax-full`）、uv + Playwright（Chrome）、Pillow（封面合成）、requests（Release 上传）、Adobe After Effects（包装渲染）。
 

@@ -1,0 +1,49 @@
+OK C01 1.00 | ASR: 期末速成第七段五大高频证明母题压轴十一份期末证卷里十份都有证明大题分值八到十四分但翻来覆去考的其实就是这五道母题 | 稿: 期末速成，第七段，五大高频证明母题压轴！十一份期末正卷里十份都有证明大题，分值八到十四分，但翻来覆去考的其实就是这五道母题。
+OK C02 0.99 | ASR: 声明题从来不是拼灵感而是记准每类题的第一行破题钥匙钥匙一插进去后面三四行会像多米诺骨牌一样自己倒完 | 稿: 证明题从来不是拼灵感，而是记准每类题的第一行破题钥匙。钥匙一插进去，后面三四行会像多米诺骨牌一样自己倒完！
+      差异: z→s
+⚠ C03 0.85 | ASR: 第一母题二零二五最新卷第七题第一问也是二零二一a卷第八题对任意m行n列时矩阵a证明AX等于零与a转至AX等于零同解也就是两者的零空间完全相等 | 稿: 第一母题，二零二五最新卷第七题第一问，也是二零二一A卷第八题，对任意m行n列实矩阵A，证明A x等于零与A转置A x等于零同解，也就是两者的零空间完全相等。
+      差异: iaikesidengyulingyuaizhuanzhiaiaikesi→xdengyulingyuaizhuanzhiax
+OK C04 0.95 | ASR: 证明两个集合相等老规矩双向包含先正正向只要AX等于零两边同时左乘a转置立刻得到a转至AX等于零一行秒杀 | 稿: 证明两个集合相等，老规矩双向包含。先证正向，只要A x等于零，两边同时左乘A转置，立刻得到A转置A x等于零，一行秒杀！
+      差异: iaikesi→x iaikesi→x
+⚠ C05 0.76 | ASR: 第一把破题钥匙两边左乘x转置配长度平方由a转至AX等于零左成x转置写成AX转置成AX也就是AX长度的平方等于零时向量长度平方为零当且仅当向量本身是零向量立刻推出AX等于零双向正b | 稿: 第一把破题钥匙，两边左乘x转置配长度平方！由A转置A x等于零左乘x转置，写成A x转置乘A x，也就是A x长度的平方等于零。实向量长度平方为零，当且仅当向量本身是零向量，立刻推出A x等于零，双向证毕！
+      差异: iaikesidengyulingzuochengaikesizhuanzhixiechengaiaikesizhuanzhichengaiaikesi→xdengyulingzuochengaikesizhuanzhixiechengaxzhuanzhichengax iaikesi→x iaikesi→x
+OK C06 0.99 | ASR: 第二母题二零二三a卷第七题二零一八b卷第七题还有官方样卷三第七题三度原题复现若两个n阶方阵a和b满足AB等于零矩阵证明a的质加b的质不超过n | 稿: 第二母题，二零二三A卷第七题、二零一八B卷第七题，还有官方样卷三第七题，三度原题复现，若两个n阶方阵A和B满足A B等于零矩阵，证明A的秩加B的秩不超过n。
+      差异: i→∅ i→∅
+OK C07 0.99 | ASR: 第二把破题钥匙把b按列拆开把b的列空间整块装进a的零空间把b按列展开AB等于零说明b的每一列组成a都是零向量也就是说b的每一列全都落在a的零空间里 | 稿: 第二把破题钥匙，把B按列拆开，把B的列空间整块装进A的零空间！把B按列展开，A B等于零说明B的每一列左乘A都是零向量，也就是说B的每一列全都落在A的零空间里！
+      差异: ibi→b o→∅
+OK C08 1.00 | ASR: 因为a的零空间是子空间对线性组合封闭所以b的整个列空间都包含在a的零空间里直接比较维数b的质等于b列空间的维数不超过a零空间的维数 | 稿: 因为A的零空间是子空间，对线性组合封闭，所以B的整个列空间都包含在A的零空间里！直接比较维数，B的秩等于B列空间的维数，不超过A零空间的维数。
+OK C09 1.00 | ASR: 最后代进至零画度定理a零空间的维数等于n减a的秩一项即得a的秩加b的秩不超过n四行拿满八到十分用三阶至一矩阵乘至二矩阵等于零来印证正好卡在等号一加二等于三上 | 稿: 最后代进秩零化度定理，A零空间的维数等于n减A的秩，移项即得A的秩加B的秩不超过n，四行拿满八到十分！用三阶秩一矩阵乘秩二矩阵等于零来印证，正好卡在等号一加二等于三上。
+OK C10 1.00 | ASR: 第三目题二零二五第七题第二问二零二四a卷第六题二零一九b卷第三题连年打卡证明n阶方阵a可逆当且仅当所有特征值不为零而且当a可逆时拉姆达分之一是a逆的特征值 | 稿: 第三母题，二零二五第七题第二问、二零二四A卷第六题、二零一九B卷第三题连年打卡，证明n阶方阵A可逆当且仅当所有特征值不为零；而且当A可逆时，拉姆达分之一是A逆的特征值。
+OK C11 0.97 | ASR: 第三把破题钥匙超清定义是AX等于拉姆达x并且白纸黑字写明x是非零向量先证第一问零是特征值等价于存在非零向量让AX等于零也就是a不可逆取否定立刻得到a可逆当且仅当所有特征值全部为零 | 稿: 第三把破题钥匙，抄清定义式A x等于拉姆达x，并且白纸黑字写明x是非零向量！先证第一问，零是特征值等价于存在非零向量让A x等于零，也就是A不可逆；取否定立刻得到A可逆当且仅当所有特征值全不为零！
+      差异: iaikesi→x iaikesi→x
+⚠ C12 0.54 | ASR: 再证第二问设AX等于兰姆达x先交代由第一问知道兰姆达不为零再在两边左乘a逆得到x等于兰姆达倍a逆x两边同除兰姆达就证出兰姆达分之一是a逆的特征值比如三一一三的矩阵特征值是四和二逆矩阵特征值恰好是四分之一和二分之一特征向量分毫不差 | 稿: 再证第二问，设A x等于拉姆达x，先交代由第一问知道拉姆达不为零，再在两边左乘A逆，得到x等于拉姆达倍A逆x，两边同除拉姆达，就证出拉姆达分之一是A逆的特征值！比如三一、一三的矩阵特征值是四和二，逆矩阵特征值恰好是四分之一和二分之一，特征向量分毫不差！
+      差异: iaikesidengyulamudaaikesi→∅ ianjiaodaiyoudiyiwenzhidaolamudabuweilingzaizailiangbianzuochengainidedao→dengyulanmuda dengyulamudabeiainiaikesiliangbiantongchulamuda→xian uzheng→aodaiyoudiyiwenzhidaolanmudabuweilingzaizailiangbianzuo ula→engainidedaoaikesidengyulanmudabeiainiaikesiliangbiantongchulanmudajiuzhengchulan
+OK C13 1.00 | ASR: 第四母题二零二二a卷第七题十四分两问第一问证明正交矩阵q的任意特征值绝对值等于一第二问证明内积空间里非零的两两正交向量组必定线性无关 | 稿: 第四母题，二零二二A卷第七题，十四分两问，第一问证明正交矩阵Q的任意特征值绝对值等于一；第二问证明内积空间里非零的两两正交向量组必定线性无关。
+⚠ C14 0.15 | ASR: 第一问第四把破题钥匙正交矩阵刚性保长度设QX等于兰姆达x且x非零两侧取范数预负特征值就左乘共轭转置因为q转至q等于单位阵左边长度不变还是x的长度右边变成兰姆达绝对值乘x的长度因为x非零长度大于零右区立刻得到绝对值等于一反射阵特征值是正负一平面旋转阵是正负虚数单位长度全是一 | 稿: 第一问第四把破题钥匙，正交矩阵刚性保长度！设Q x等于拉姆达x且x非零，两侧取范数，遇复特征值就左乘共轭转置，因为Q转置Q等于单位阵，左边长度不变还是x的长度，右边变成拉姆达绝对值乘x的长度。因为x非零长度大于零，消去立刻得到绝对值等于一！反射阵特征值是正负一，平面旋转阵是正负虚数单位，长度全是一。
+      差异: iuaikesidengyulamudaaikesiqieaikesifeilingliangcequfanshuyufutezhengzhijiuzuochenggongezhuanzhiyinweiqiuzhuanzhiqiudengyudanweizhenzuobianchangdububianhaishiaikesidechangduyoubianbianchenglamudajueduizhichengaikesidechangduyinweiaikesifeilingchangdudayuling→∅ iaoqulikededaojueduizhidengyuyifanshezhentezhengzhishizhengfuyiping→dengyulan ianxuanzhuanzhenshizhengfuxushuda→udaaikesiqieaikesifeilingliangcequfanshuyufutezhengzhijiuzuochenggongezhuanzhiyi changduquanshiyi→qiuzhuanzhiqiudengyudanweizhenzuobianchangdububianhaishiaikesidechangduyoubianbianchenglanmudajueduizhichengaikesidechangduyinweiaikesifeilingchangdudayulingyouqulikededaojueduizhidengyuyifanshezhentezhengzhishizhengfuyipingmianxuanzhuanzhenshizhengfuxushudanweichangduquanshiyi
+OK C15 0.92 | ASR: 第二问按线性无关的定义先设c一v一加到CNVN等于零向量怎么把DK个系数CK单独揪出来两边同时和VK做内积 | 稿: 第二问按线性无关的定义，先设c一v一加到c n v n等于零向量。怎么把第k个系数c k单独揪出来？两边同时和v k做内积！
+      差异: xie→c weie→v i→∅ ai→∅ xi→c ai→∅ wei→v ai→∅
+OK C16 0.91 | ASR: 由内积线性性拆开所有不相等的交叉项因为正交全变成零只剩CK乘以VK自身的内积等于零又因为提设每个VK都非零自身内积严格大于零强制推出所有系数CK全为零线性无关正弊 | 稿: 由内积线性性拆开，所有不相等的交叉项因为正交全变成零，只剩c k乘以v k自身的内积等于零！又因为题设每个v k都非零，自身内积严格大于零，强制推出所有系数c k全为零，线性无关证毕！
+      差异: xikaichengyiweikai→ckchengyivk weikai→vk xikai→ck
+OK C17 1.00 | ASR: 第五母题二零一八a卷第五题与官方样卷三第九题对线性变换t证明t是单设的充要条件是t的和只含零向量如果定义域和目标空间相同且为有限维再证明t是单设与满射互为充要条件 | 稿: 第五母题，二零一八A卷第五题与官方样卷三第九题，对线性变换T，证明T是单射的充要条件是T的核只含零向量；如果定义域和目标空间相同且为有限维，再证明T是单射与满射互为充要条件。
+⚠ C18 0.54 | ASR: 第一问第五把破t钥匙把t问一等于t问二一项并用线线型合并成t作用在VN二上等于零正向若单设且t问等于零等于t零力得安默曼等于零所以和只有零反向若和只有零且t问一等于t问二推出问一减问二落在和里等于零于是win等于问二单设正臂 | 稿: 第一问第五把破题钥匙，把T v一等于T v二移项，并用线性性合并成T作用在v一减v二上等于零！正向若单射且T v等于零等于T零，立得v等于零，所以核只有零；反向若核只有零且T v一等于T v二，推出v一减v二落在核里等于零，于是v一等于v二，单射证毕！
+      差异: iyidengyutiweieryixiangbingyongxianxing→nyidengyutiweneryixiangbingyongxianxian weiyijianwei→vn idengyulingdengyutilinglidewei→ndengyulingdengyutilinglideanmoman iyidengyutiwei→nyidengyutiwen i→n ierluozaihelidengyulingyushiweiyidengyuweierdanshezhengbi→nerluozaihelidengyulingyushiwindengyuwenerdanshezhengbi
+OK C19 0.99 | ASR: 第二问记出质邻画度天平和的维数加项的维数等于v的维数因为v的维数有限单设等价于和的维数为零等价于项的维数等于v的维数也就是项子空间占满整个v等价于满设一串单且仅单干净秒杀 | 稿: 第二问祭出秩零化度天平，核的维数加像的维数等于V的维数！因为V的维数有限，单射等价于核的维数为零，等价于像的维数等于V的维数，也就是像子空间占满整个V，等价于满射，一串当且仅当干净秒杀！
+      差异: g→∅ g→∅ g→∅
+⚠ C20 0.15 | ASR: 本段套路卡五大证明就被无法骑手钥匙第一a转至AX等于零组成x转至配长度平方第二AB等于零看b的列落径a的零空间第四特征值提超清定义式并标明非零向量第四正交提取长度或者和VK做内积第五单设满设一项凑合再配置零画度天平 | 稿: 本段套路卡，五大证明就背五把起手钥匙，第一，A转置A x等于零左乘x转置配长度平方；第二，A B等于零看B的列落进A的零空间；第三，特征值题抄清定义式并标明非零向量；第四，正交题取长度或者和v k做内积；第五，单射满射移项凑核再配秩零化度天平。
+      差异: baqishouyaoshidiyiaizhuanzhiaiaikesidengyulingzuochengaikesizhuanzhipeichangduping→∅ ngdieraibidengyulingkanbidelieluojinaidelingkongjiandisantezhengzhitichao→∅ ngdingyishibingbiaomingfeiling→shouyaoshidiyiaizhuanzhia iangliangdisizhengjiaotiquchangduhuozheheweikaizuoneijidiwudanshemansheyixiangcouheza→dengyulingzuchengaikesizhuanzh zhilinghuadutian→changdu ∅→fangdierabdengyulingkanbidelieluojingaidelingkongjiandisitezhengzhitichaoqingdingyishibingbiaomingfeilingxiangliangdisizhengjiaotiquchangduhuozhehevkzuoneijidiwudanshemansheyixiangcouhezaipeizhilinghuadutianping
+OK D01 1.00 | ASR: 证明题我最头疼了对着空白答题指定五分钟根本不知道第一行该写什么 | 稿: 证明题我最头疼了，对着空白答题纸盯五分钟，根本不知道第一行该写什么。
+OK D02 0.94 | ASR: 那反向更简单呀从a转至AX等于零出发两边左乘a转置的逆把a转置消掉不就剩AX等于零了吗 | 稿: 那反向更简单呀！从A转置A x等于零出发，两边左乘A转置的逆，把A转置消掉，不就剩A x等于零了吗？
+      差异: iaikesi→x iaikesi→x
+OK D03 1.00 | ASR: 我要是偷个懒忘了写由a可逆推出拉姆达不为零就直接除以拉姆达阅卷老师真会扣分吗 | 稿: 我要是偷个懒，忘了写由A可逆推出拉姆达不为零就直接除以拉姆达，阅卷老师真会扣分吗？
+OK D04 1.00 | ASR: 原来期末压轴证明每到就三四行核心逻辑最后一段判断填空十二连击加期末考前十二条全力收官 | 稿: 原来期末压轴证明每道就三四行核心逻辑！最后一段，判断填空十二连击加期末考前十二条，全力收官！
+OK G01 1.00 | ASR: 当场爆雷a可能是三行两列的长方形矩阵就算方阵也未必可逆哪来的a转置的逆比如三行两列至一矩阵a转置只有两行三列绝不可逆可两者的零空间照样完全相同 | 稿: 当场爆雷！A可能是三行两列的长方形矩阵，就算方阵也未必可逆，哪来的A转置的逆？比如三行两列秩一矩阵，A转置只有两行三列绝不可逆，可两者的零空间照样完全相同！
+OK G02 1.00 | ASR: 顺手白嫖一条推论因为零空间维数相同由质零化度定理立刻推出a转至a的质等于a的质这正是最小二乘里列满质就能保证a转至a可逆的底层根基 | 稿: 顺手白嫖一条推论，因为零空间维数相同，由秩零化度定理立刻推出A转置A的秩等于A的秩！这正是最小二乘里列满秩就能保证A转置A可逆的底层根基。
+OK G03 1.00 | ASR: 真会扣一到两分除以一个数之前必须说明它不为零这是证明题的题彩分点顺带记住二零一九b卷第三题的延伸a和a逆共享同一批特征向量所以a可对角化时a逆也必可对角化 | 稿: 真会扣一到两分！除以一个数之前必须说明它不为零，这是证明题的铁踩分点。顺带记住二零一九B卷第三题的延伸，A和A逆共享同一批特征向量，所以A可对角化时A逆也必可对角化！
+      差异: e→∅
+OK G04 0.98 | ASR: 采芬提醒第二问必须显示写一句因为VK是非零向量所以长度平方严格大于零要是集合里混进了零向量它跟谁内积都是零但必然线性相关 | 稿: 踩分提醒，第二问必须显式写一句，因为v k是非零向量，所以长度平方严格大于零！要是集合里混进了零向量，它跟谁内积都是零，但必然线性相关。
+      差异: wei→v ai→∅
+OK G05 0.99 | ASR: 高阶提醒这一步必须写明因为VA是有限维空间在无限维多项式空间里求导算子满设却不单设乘以x的右移算子单设却不满设维数天平只有在有限维才锁死 | 稿: 高阶提醒，这一步必须写明因为V是有限维空间！在无限维多项式空间里，求导算子满射却不单射，乘以x的右移算子单射却不满射，维数天平只有在有限维才锁死。
+      差异: wei→va
+
+需人工复听 / 重配：C03 C05 C12 C14 C18 C20

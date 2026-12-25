@@ -1,0 +1,16 @@
+{
+  "qtaq": "Q^{T} A Q = D",
+  "a25": "A = \\begin{pmatrix} 1 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 0 \\\\ 0 & 0 & 3 & 1 \\\\ 0 & 0 & 1 & 3 \\end{pmatrix}",
+  "q25": "Q = \\begin{pmatrix} 1 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 0 \\\\ 0 & 0 & \\tfrac{1}{\\sqrt{2}} & -\\tfrac{1}{\\sqrt{2}} \\\\ 0 & 0 & \\tfrac{1}{\\sqrt{2}} & \\tfrac{1}{\\sqrt{2}} \\end{pmatrix}, \\quad D = \\operatorname{diag}(1, 1, 4, 2)",
+  "u25": "x^{T} A x = u_1^2 + u_2^2 + 4u_3^2 + 2u_4^2",
+  "f19": "f = x_1^2 + x_2^2 - x_3^2 + 2x_1 x_2 + 2x_1 x_3 - 2x_2 x_3",
+  "a19": "A = \\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 1 & -1 \\\\ 1 & -1 & -1 \\end{pmatrix}",
+  "char19": "\\det(A - \\lambda I) = -(\\lambda - 2)(\\lambda - 1)(\\lambda + 2) = 0",
+  "q19": "Q = \\begin{pmatrix} \\tfrac{1}{\\sqrt{2}} & \\tfrac{1}{\\sqrt{3}} & -\\tfrac{1}{\\sqrt{6}} \\\\ \\tfrac{1}{\\sqrt{2}} & -\\tfrac{1}{\\sqrt{3}} & \\tfrac{1}{\\sqrt{6}} \\\\ 0 & \\tfrac{1}{\\sqrt{3}} & \\tfrac{2}{\\sqrt{6}} \\end{pmatrix}, \\quad Q^{T} A Q = \\operatorname{diag}(2, 1, -2)",
+  "a22": "A(t) = \\begin{pmatrix} 1 & t & -1 \\\\ t & 4 & 2 \\\\ -1 & 2 & 4 \\end{pmatrix}",
+  "hur22": "\\Delta_1 = 1 > 0, \\quad \\Delta_2 = 4 - t^2 > 0, \\quad \\Delta_3 = -4(t+2)(t-1) > 0",
+  "ans22": "t \\in (-2,\\, 1)",
+  "c19": "C = \\begin{pmatrix} 1 & -1 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & 1 & -1 \\end{pmatrix}, \\quad \\det C = -1, \\quad C^{T} A C = \\operatorname{diag}(1, -2, 2)",
+  "cg": "C_g = \\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & -1 & -1 \\\\ 0 & 0 & 1 \\end{pmatrix}, \\quad \\det C_g = -2, \\quad C_g^{T} A_g C_g = \\operatorname{diag}(2, -2, 2)",
+  "canon": "B = C^{T} A C \\;\\Longrightarrow\\; w_1^2 + w_2^2 - w_3^2, \\quad (p, q) = (2, 1)"
+}

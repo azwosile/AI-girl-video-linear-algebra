@@ -1,0 +1,22 @@
+{
+  "q1": "\\det(A + B) \\stackrel{?}{=} \\det A + \\det B",
+  "r1": "\\det(I_2 + I_2) = \\det(2I_2) = 4 \\ne 1 + 1 = 2",
+  "q2": "A \\not\\sim A + I",
+  "r2": "\\operatorname{tr}(A + I) = \\operatorname{tr} A + n \\ne \\operatorname{tr} A",
+  "q3": "A = A^{T},\\; \\det A > 0 \\;\\stackrel{?}{\\Longrightarrow}\\; A > 0",
+  "r3": "A = -I_2 = \\begin{pmatrix}-1 & 0 \\\\ 0 & -1\\end{pmatrix}:\\; \\det = 1 > 0,\\; \\lambda = -1, -1",
+  "q4": "A = xy^{T} \\quad (x, y \\ne 0 \\in \\mathbb{R}^n,\\; n \\ge 2)",
+  "r4": "\\operatorname{rank}(A) = 1,\\; \\dim N(A) = n - 1,\\; \\det A = 0,\\; \\lambda = \\{y^{T}x, 0, \\dots, 0\\}",
+  "q5": "|A_{3\\times 3}| = 2 \\Rightarrow |A\\operatorname{adj}A| = ? \\qquad \\lambda = 0,1,2 \\Rightarrow \\det(A^2 - A + I) = ?",
+  "r5": "|2I_3| = 2^3 = 8 \\qquad\\qquad \\det(A^2 - A + I) = 1 \\cdot 1 \\cdot 3 = 3",
+  "q6": "\\ker(S \\circ T) = \\{0\\} \\;\\stackrel{?}{\\Longrightarrow}\\; \\ker(T) = \\{0\\}",
+  "r6": "T(v) = 0 \\Rightarrow S(T(v)) = 0 \\Rightarrow v = 0 \\quad (\\ker S \\text{ may be } \\ne \\{0\\})",
+  "q7": "\\nexists\\, A \\in \\mathbb{R}^{3\\times 3} \\text{ s.t. } A^2 = -I_3",
+  "r7": "(\\det A)^2 = \\det(-I_3) = (-1)^3 = -1 < 0 \\quad (\\text{vs } J_2^2 = -I_2)",
+  "q89": "A^{T}Ax = A^{T}b \\text{ consistent?} \\qquad\\qquad \\{Q : Q^{T}Q = I\\} \\le \\mathbb{R}^{n\\times n}?",
+  "r89": "\\text{Q8 } \\checkmark:\\; \\hat{b} \\in R(A) \\qquad\\qquad \\text{Q9 } \\times:\\; O \\notin S,\\; I + (-I) = O",
+  "q1011": "A \\sim B \\Rightarrow \\text{same eigvecs?} \\qquad\\qquad \\text{mult } k \\Rightarrow k \\text{ eigvecs?}",
+  "r1011": "\\text{Q10 } \\times:\\; v \\mapsto S^{-1}v \\qquad\\qquad \\text{Q11 } \\times:\\; \\begin{pmatrix}2 & 1 \\\\ 0 & 2\\end{pmatrix}",
+  "q12": "\\det(cI_n - A) \\stackrel{?}{=} \\det(cI_n - A^{T}) \\qquad \\operatorname{tr}\\!\\begin{pmatrix}1 & -2 & 2 \\\\ -2 & -2 & 4 \\\\ 2 & 4 & -2\\end{pmatrix} = ?",
+  "r12": "\\det(M^{T}) = \\det M \\;\\checkmark \\qquad \\lambda_1 + \\lambda_2 + \\lambda_3 = 1 - 2 - 2 = -3"
+}

@@ -1,0 +1,8 @@
+{
+  "q1_lsq": "A^{T}A = \\begin{bmatrix}3&0\\\\0&2\\end{bmatrix}, \\quad A^{T}\\mathbf{b} = \\begin{bmatrix}4\\\\3\\end{bmatrix} \\implies f(x) = \\tfrac{4}{3} + \\tfrac{3}{2}x",
+  "q2_lsq": "A^{T}A = \\begin{bmatrix}6&-5\\\\-5&6\\end{bmatrix}, \\quad A^{T}\\mathbf{b} = \\begin{bmatrix}10\\\\-7\\end{bmatrix} \\implies \\hat{\\mathbf{x}} = \\begin{bmatrix}\\tfrac{25}{11}\\\\\\tfrac{8}{11}\\end{bmatrix}",
+  "q2_res": "\\mathbf{r} = \\mathbf{b} - A\\hat{\\mathbf{x}} = \\tfrac{13}{11}\\begin{bmatrix}3\\\\1\\\\1\\end{bmatrix}, \\quad A^{T}\\mathbf{r} = \\mathbf{0}",
+  "q3_fast": "A^{T}A = I_2 \\implies \\hat{\\mathbf{x}} = A^{T}\\mathbf{b} = \\begin{bmatrix}2\\\\-2\\end{bmatrix}",
+  "q4_qr": "R\\hat{\\mathbf{x}} = Q^{T}\\mathbf{b} \\iff \\begin{bmatrix}5&-2\\\\0&4\\end{bmatrix}\\hat{\\mathbf{x}} = \\begin{bmatrix}\\tfrac{11}{5}\\\\\\tfrac{3}{5}\\end{bmatrix} \\implies \\hat{\\mathbf{x}} = \\begin{bmatrix}0.5\\\\0.15\\end{bmatrix}",
+  "q5_quad": "y = \\tfrac{21}{20} + \\tfrac{13}{20}x + \\tfrac{1}{4}x^{2}"
+}

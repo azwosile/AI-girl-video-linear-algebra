@@ -53,6 +53,7 @@ C = {
  'ep08': dict(tag='AI娘线性代数课 · EP 08', num='08', title=['迭代法'], sub='Jacobi · GS · SOR · 谱半径生死线', chips=['Leon 第8章', '3B1B式图解', '大稀疏系统'], acc='ds'),
  'ep09': dict(tag='AI娘线性代数课 · EP 09', num='09', title=['若尔当', '标准形'], sub='规范形 · 幂零链 · 极小多项式', chips=['Leon 第9章', '3B1B式图解', '终章收官'], acc='gpt'),
  'spx': dict(tag='AI娘线性代数课 · 特别篇', num='75', title=['期中', '速成版'], sub='75 分钟 · 9 份真题 · 8 类题型', chips=['考前必看', '真题逐步讲', '考前十条'], acc='claude', stamp='救急'),
+ 'sfx': dict(tag='AI娘线性代数课 · 期末特别篇', num='60', title=['期末', '速成版'], sub='11 套真题 · 3 套模拟 · 同济演练', chips=['考前必看', '12张套路卡', '含同济补强'], acc='claude', stamp='急救'),
  'sp1': dict(tag='特别篇 1/7 · 期中真题精讲', num='1', title=['含参', '方程组'], sub='三张平面的三种结局', chips=['2018–19', '2024–25', '2025–26'], acc='claude'),
  'sp2': dict(tag='特别篇 2/7 · 期中真题精讲', num='2', title=['初等矩阵', 'LU 与逆'], sub='每年必考的 10 分，怎么稳拿', chips=['7/7 年必考', '乘数归位', '逆印章'], acc='ds'),
  'sp3': dict(tag='特别篇 3/7 · 期中真题精讲', num='3', title=['行列式'], sub='公式连击 + 余子式“偷梁换柱”', chips=['填空秒杀', '4×4 消元', '伴随'], acc='gpt'),

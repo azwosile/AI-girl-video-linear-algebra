@@ -17,6 +17,7 @@ pipeline/_from_calc/
 
 # 大体积原稿
 assets/characters/raw/
+assets/characters/raw_v3/
 assets/fonts/src/
 .cache48/
 

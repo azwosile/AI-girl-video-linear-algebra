@@ -1,0 +1,10 @@
+{
+ "lu": "PA=LU:\\;\\tfrac13n^3,\\qquad A=LL^T:\\;{\\color{#4FC1A6}\\tfrac16n^3}",
+ "sp": "\\mathrm{Iter}:\\;O\\big({\\color{#E06A3A}k\\cdot\\mathrm{nnz}(A)}\\big),\\qquad\\mathrm{Mem}:\\;O(\\mathrm{nnz})",
+ "mrhs": "m\\;\\mathrm{RHS}:\\quad\\mathrm{LU}\\;\\tfrac13n^3+mn^2\\quad\\mathrm{vs}\\quad\\mathrm{Iter}\\;m\\cdot k\\cdot n^2",
+ "self": "\\mathbf e^{(k+m)}=T^m\\big(\\mathbf e^{(k)}+{\\color{#E8577A}\\boldsymbol\\delta}\\big)\\;\\xrightarrow{\\rho(T)<1}\\;\\mathbf 0",
+ "cond": "\\frac{\\|\\mathbf e\\|}{\\|\\mathbf x^*\\|}\\le{\\color{#E8577A}\\mathrm{cond}(A)}\\frac{\\|\\mathbf r\\|}{\\|\\mathbf b\\|}",
+ "quad": "\\min_{\\mathbf x}\\;\\phi(\\mathbf x)=\\tfrac12\\mathbf x^TA\\mathbf x-\\mathbf b^T\\mathbf x\\;\\Longleftrightarrow\\;A\\mathbf x=\\mathbf b",
+ "aconj": "\\mathbf p_i^TA\\mathbf p_j=0\\;(i\\ne j),\\qquad A=\\begin{bmatrix}4&1\\\\1&3\\end{bmatrix},\\;\\mathbf b=\\begin{bmatrix}5\\\\4\\end{bmatrix}",
+ "cg2": "\\mathbf x^{(1)}=\\begin{bmatrix}205/188\\\\41/47\\end{bmatrix}\\approx\\begin{bmatrix}1.09\\\\0.87\\end{bmatrix}\\;\\longrightarrow\\;\\mathbf x^{(2)}={\\color{#4FC1A6}\\begin{bmatrix}1\\\\1\\end{bmatrix}}"
+}

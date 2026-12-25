@@ -1,0 +1,12 @@
+{
+ "sor1": "x_i^{(k+1)}=x_i^{(k)}+{\\color{#E06A3A}\\omega}\\big(x_i^{\\mathrm{GS}}-x_i^{(k)}\\big)",
+ "sor2": "x_i^{(k+1)}=(1-{\\color{#E06A3A}\\omega})x_i^{(k)}+{\\color{#E06A3A}\\omega}\\,x_i^{\\mathrm{GS}}",
+ "tw": "T_\\omega=(D-{\\color{#E06A3A}\\omega}L)^{-1}\\big((1-{\\color{#E06A3A}\\omega})D+{\\color{#E06A3A}\\omega}U\\big)",
+ "kdet": "\\det(T_\\omega)=\\frac{(1-\\omega)^n\\det D}{\\det D}={\\color{#E8577A}(1-\\omega)^n}",
+ "krho": "\\rho(T_\\omega)\\ge|1-\\omega|\\;\\Longrightarrow\\;{\\color{#E06A3A}0<\\omega<2}",
+ "or": "A=A^T\\succ0,\\;0<\\omega<2\\;\\Longrightarrow\\;{\\color{#4FC1A6}\\rho(T_\\omega)<1}",
+ "pois": "A=\\begin{bmatrix}2&-1&0\\\\-1&2&-1\\\\0&-1&2\\end{bmatrix},\\quad\\mathbf b=\\begin{bmatrix}1\\\\0\\\\1\\end{bmatrix},\\;\\mathbf x^*=\\begin{bmatrix}1\\\\1\\\\1\\end{bmatrix}",
+ "rJ": "\\rho(T_J)=\\frac{\\sqrt2}{2}\\approx0.707,\\quad\\rho(T_{\\mathrm{GS}})=\\frac12=0.5",
+ "wopt": "\\omega_{\\mathrm{opt}}=\\frac{2}{1+\\sqrt{1-\\rho(T_J)^2}}={\\color{#E06A3A}4-2\\sqrt2}\\approx1.172",
+ "ropt": "\\rho(T_{\\omega_{\\mathrm{opt}}})=\\omega_{\\mathrm{opt}}-1={\\color{#4FC1A6}3-2\\sqrt2}\\approx0.172"
+}

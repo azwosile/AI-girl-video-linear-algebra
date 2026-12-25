@@ -1,0 +1,14 @@
+{
+  "split_mn": "A = M - N, \\quad M\\mathbf{x}^{(k+1)} = N\\mathbf{x}^{(k)} + \\mathbf{b}",
+  "iter_tc": "\\mathbf{x}^{(k+1)} = T\\mathbf{x}^{(k)} + \\mathbf{c}, \\quad T = M^{-1}N,\\ \\mathbf{c} = M^{-1}\\mathbf{b}",
+  "err_tk": "\\mathbf{e}^{(k)} = T^{k}\\mathbf{e}^{(0)}",
+  "iff_thm": "\\lim_{k\\to\\infty} T^{k} = O \\iff \\rho(T) < 1",
+  "nec_eq": "T^{k}\\mathbf{v} = \\lambda^{k}\\mathbf{v}, \\quad \\|\\mathbf{e}^{(k)}\\| = |\\lambda|^{k}\\|\\mathbf{v}\\|",
+  "diag_eq": "T = XDX^{-1} \\implies T^{k} = XD^{k}X^{-1} \\to O",
+  "jordan_j": "J = \\begin{bmatrix} \\tfrac{1}{2} & 1 \\\\ 0 & \\tfrac{1}{2} \\end{bmatrix}",
+  "jordan_jk": "J^{k} = \\begin{bmatrix} (\\tfrac{1}{2})^{k} & k(\\tfrac{1}{2})^{k-1} \\\\ 0 & (\\tfrac{1}{2})^{k} \\end{bmatrix} \\to O",
+  "norm_pf": "|\\lambda|\\|\\mathbf{v}\\| = \\|T\\mathbf{v}\\| \\le \\|T\\|\\|\\mathbf{v}\\| \\implies \\rho(T) \\le \\|T\\|",
+  "cex_t": "T = \\begin{bmatrix} 0 & 2 \\\\ \\tfrac{1}{8} & 0 \\end{bmatrix}, \\quad \\|T\\|_\\infty = 2,\\ \\rho(T) = \\tfrac{1}{2}",
+  "cex_pow": "T^{2} = \\tfrac{1}{4}I, \\quad T^{4} = \\tfrac{1}{16}I \\to O",
+  "rate_eq": "k_{10} \\approx \\frac{\\ln 10}{-\\ln \\rho(T)}"
+}

@@ -4,10 +4,41 @@
 用法：python3 make_covers.py [id ...]
 """
 import sys, os
+from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-SERIF = '/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc'
-SANS = '/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc'
+_ROOT = Path(__file__).resolve().parents[1]
+
+
+def _pick_font(candidates):
+    for p in candidates:
+        if os.path.exists(p):
+            return p
+    return candidates[0]
+
+
+SERIF = _pick_font([
+    str(_ROOT / 'assets' / 'fonts' / 'src' / 'serif.ttf'),
+    str(_ROOT / 'assets' / 'fonts' / 'NotoSerifSC-Black.otf'),
+    str(_ROOT / 'assets' / 'fonts' / 'NotoSerifCJK-Bold.ttc'),
+    str(_ROOT / 'assets' / 'fonts' / 'SourceHanSerifSC-Bold.otf'),
+    '/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc',
+    '/usr/share/fonts/noto-cjk/NotoSerifCJK-Bold.ttc',
+    'C:/Windows/Fonts/NotoSerifSC-Bold.otf',
+    'C:/Windows/Fonts/simsun.ttc',
+    'C:/Windows/Fonts/msyhbd.ttc',
+])
+SANS = _pick_font([
+    str(_ROOT / 'assets' / 'fonts' / 'src' / 'sans.ttf'),
+    str(_ROOT / 'assets' / 'fonts' / 'NotoSansSC-Bold.otf'),
+    str(_ROOT / 'assets' / 'fonts' / 'NotoSansSC-Medium.otf'),
+    str(_ROOT / 'assets' / 'fonts' / 'NotoSansCJK-Bold.ttc'),
+    str(_ROOT / 'assets' / 'fonts' / 'SourceHanSansSC-Bold.otf'),
+    '/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc',
+    '/usr/share/fonts/noto-cjk/NotoSansCJK-Bold.ttc',
+    'C:/Windows/Fonts/msyhbd.ttc',
+    'C:/Windows/Fonts/simhei.ttf',
+])
 PAPER, INK, PERI, MID, FREE = (18, 16, 16), (242, 226, 200), (224, 106, 58), (168, 153, 130), (232, 87, 122)
 ACC = {'claude': PERI, 'ds': (77, 107, 254), 'gpt': (63, 168, 142)}
 
@@ -19,6 +50,7 @@ C = {
  'ep05': dict(tag='AI娘线性代数课 · EP 05', num='05', title=['正交性'], sub='垂直，就是最近', chips=['Leon 第5章', '3B1B式图解', '零基础'], acc='ds'),
  'ep06': dict(tag='AI娘线性代数课 · EP 06', num='06', title=['特征值'], sub='那些方向不变的向量', chips=['Leon 第6章', '3B1B式图解', '零基础'], acc='gpt'),
  'ep07': dict(tag='AI娘线性代数课 · EP 07', num='07', title=['数值', '线性代数'], sub='计算机到底怎么算矩阵', chips=['Leon 第7章', '3B1B式图解', '全课完结'], acc='claude'),
+ 'ep08': dict(tag='AI娘线性代数课 · EP 08', num='08', title=['迭代法'], sub='Jacobi · GS · SOR · 谱半径生死线', chips=['Leon 第8章', '3B1B式图解', '大稀疏系统'], acc='ds'),
  'spx': dict(tag='AI娘线性代数课 · 特别篇', num='75', title=['期中', '速成版'], sub='75 分钟 · 9 份真题 · 8 类题型', chips=['考前必看', '真题逐步讲', '考前十条'], acc='claude', stamp='救急'),
  'sp1': dict(tag='特别篇 1/7 · 期中真题精讲', num='1', title=['含参', '方程组'], sub='三张平面的三种结局', chips=['2018–19', '2024–25', '2025–26'], acc='claude'),
  'sp2': dict(tag='特别篇 2/7 · 期中真题精讲', num='2', title=['初等矩阵', 'LU 与逆'], sub='每年必考的 10 分，怎么稳拿', chips=['7/7 年必考', '乘数归位', '逆印章'], acc='ds'),
@@ -31,7 +63,12 @@ C = {
 
 
 def font(path, size):
-    return ImageFont.truetype(path, size, index=2)  # index 2 = SC in Noto CJK ttc
+    if path.lower().endswith('.ttc'):
+        try:
+            return ImageFont.truetype(path, size, index=2)  # index 2 = SC in Noto CJK ttc
+        except OSError:
+            return ImageFont.truetype(path, size, index=0)
+    return ImageFont.truetype(path, size)
 
 
 def compose(cid, W, H):

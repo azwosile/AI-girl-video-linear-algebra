@@ -1,0 +1,12 @@
+{
+  "sdd_def": "|a_{ii}| > \\sum_{j \\ne i} |a_{ij}| \\quad (i = 1, \\dots, n)",
+  "tj_norm": "\\|T_J\\|_\\infty = \\max\\!\\left(\\tfrac{2}{5},\\,\\tfrac{1}{2},\\,\\tfrac{2}{5}\\right) = \\tfrac{1}{2} < 1",
+  "tgs_norm": "\\|T_{GS}\\|_\\infty \\le \\|T_J\\|_\\infty < 1",
+  "step_con": "\\|\\mathbf{x}^{(k+1)} - \\mathbf{x}^{(k)}\\| \\le \\|T\\|\\,\\|\\mathbf{x}^{(k)} - \\mathbf{x}^{(k-1)}\\|",
+  "prior_bd": "\\|\\mathbf{x}^{(k)} - \\mathbf{x}^{*}\\| \\le \\frac{\\|T\\|^{k}}{1 - \\|T\\|}\\,\\|\\mathbf{x}^{(1)} - \\mathbf{x}^{(0)}\\|",
+  "post_bd": "\\|\\mathbf{x}^{(k)} - \\mathbf{x}^{*}\\| \\le \\frac{\\|T\\|}{1 - \\|T\\|}\\,\\|\\mathbf{x}^{(k)} - \\mathbf{x}^{(k-1)}\\|",
+  "k22_eq": "\\frac{(1/2)^{k}}{1 - 1/2}\\times 1.4 \\le 10^{-6} \\implies k = 22",
+  "cond_trap": "\\frac{\\|\\mathbf{e}\\|}{\\|\\mathbf{x}^{*}\\|} \\le \\operatorname{cond}(A)\\,\\frac{\\|\\mathbf{r}\\|}{\\|\\mathbf{b}\\|}",
+  "amp_trap": "\\rho = 0.999 \\implies \\frac{\\|T\\|}{1 - \\|T\\|} \\approx 1000",
+  "dual_stop": "\\frac{\\|\\mathbf{x}^{(k)}-\\mathbf{x}^{(k-1)}\\|}{\\|\\mathbf{x}^{(k)}\\|} < \\varepsilon_1 \\;\\wedge\\; \\frac{\\|\\mathbf{r}^{(k)}\\|}{\\|\\mathbf{b}\\|} < \\varepsilon_2 \\;\\wedge\\; k \\le k_{\\max}"
+}

@@ -1,9 +1,10 @@
 """临时封面底图（Arena 生图额度用尽时的替补）：网格 + 大圆盘 + 角色抠图 + 主题图形。"""
 from PIL import Image, ImageDraw, ImageFilter
-import math, random, sys
+from pathlib import Path
+import math, os, random, sys
 W, H = 1376, 768
 PAPER, INK, PERI = (18, 16, 16), (242, 226, 200), (224, 106, 58)
-CUT = '/home/user/mcp/chars2/cut/'
+CUT = Path(os.environ.get('CUTOUT_DIR') or (Path(__file__).resolve().parent.parent / 'assets' / 'characters' / 'cutout'))
 
 def base():
     im = Image.new('RGB', (W, H), PAPER); d = ImageDraw.Draw(im, 'RGBA')
@@ -17,7 +18,7 @@ def disc(d, cx, cy, r):
     d.ellipse([cx - r - 18, cy - r - 18, cx + r + 18, cy + r + 18], outline=PERI + (60,), width=1)
 
 def paste(im, name, h, cx, by):
-    c = Image.open(CUT + name + '.png').convert('RGBA'); bb = c.getbbox(); c = c.crop(bb)
+    c = Image.open(CUT / f'{name}.png').convert('RGBA'); bb = c.getbbox(); c = c.crop(bb)
     c = c.resize((int(c.width * h / c.height), h), Image.LANCZOS)
     sh = Image.new('RGBA', c.size, (0, 0, 0, 0)); sh.putalpha(c.getchannel('A').point(lambda a: a * 0.5))
     im.paste((0, 0, 0), (cx - c.width // 2 + 10, by - h + 8), sh.filter(ImageFilter.GaussianBlur(8)).getchannel('A'))

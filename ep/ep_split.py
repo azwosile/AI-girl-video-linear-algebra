@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""第 1–3 集拆分成片：AE 包装（片头 / 段落卡 / 片尾）+ 音效 + 角标 + 章节 → out/。
-宿主机运行：python ep_split.py [1 2 3]
-- 先等待 aerender 结束，并确认 D:/aetmp/pkg_out 下 36 个 mp4 齐全
+"""第 1–7 集拆分成片：AE 包装（片头 / 段落卡 / 片尾）+ 音效 + 角标 + 章节 → out/。
+宿主机运行：python ep_split.py [1 2 3 4 5 6 7]
+- 先等待 aerender 结束，并确认 D:/aetmp/pkg_out 下目标集包装 mp4 齐全
 - 每个包装片段混入 assets/sfx 音效 → ep/pack/<name>.mp4（h264 原样 + aac 48k 立体声）
 - 每集按 Intro → (Card k → 第 k 段) × N → End 的顺序 concat，叠加角标，写入章节，NVENC 编码
 - 输出 out/AI娘线性代数课_第N集_<标题>.mp4 和 _720p.mp4
@@ -42,7 +42,7 @@ def dur(f):
     return float(run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], timeout=30, tries=3).strip())
 
 
-def wait_render(eps=(1, 2, 3)):
+def wait_render(eps=(1, 2, 3, 4, 5, 6, 7)):
     while True:
         tl = subprocess.run(['tasklist'], capture_output=True, text=True, errors='replace', stdin=subprocess.DEVNULL).stdout.lower()
         names = [n for n in os.listdir(PKG) if n.endswith('.mp4')]
@@ -106,7 +106,7 @@ def build(e):
         files.append((body, None))
     if os.environ.get('EP_TRIAL'):
         files = files[:int(os.environ['EP_TRIAL'])]
-    files.append((add_sfx('EP%02d_End' % e), ('片尾 · 全课完结' if e == 7 else ('片尾 · 全课完结' if e == 7 else '片尾 · 下一集预告'))))
+    files.append((add_sfx('EP%02d_End' % e), '片尾 · 全课完结' if e == 7 else '片尾 · 下一集预告'))
     lst = f'{EP}/ep{e}_list.txt'; meta = f'{EP}/ep{e}_meta.txt'
     T = 0; cur = None
     with open(lst, 'w', encoding='utf-8') as L:
@@ -168,7 +168,7 @@ def build(e):
 
 
 if __name__ == '__main__':
-    eps = [int(a) for a in sys.argv[1:]] or [1, 2, 3]
+    eps = [int(a) for a in sys.argv[1:]] or [1, 2, 3, 4, 5, 6, 7]
     wait_render(eps)
     tot = {}
     for e in eps:

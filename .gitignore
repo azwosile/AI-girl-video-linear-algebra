@@ -32,3 +32,4 @@ ep/*_list.txt
 **/_sheets/
 .DS_Store
 Thumbs.db
+*.fake

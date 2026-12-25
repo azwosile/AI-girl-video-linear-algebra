@@ -22,7 +22,7 @@
 | 第 6 集 | 特征值（Leon 第 6 章） | [ep6](https://github.com/azwosile/AI-girl-video-linear-algebra/releases/tag/ep6) | 11 段 | `42:56` |
 | 第 7 集 | 数值线性代数（Leon 第 7 章） | [ep7](https://github.com/azwosile/AI-girl-video-linear-algebra/releases/tag/ep7) | 12 段 | `45:39` |
 
-> 第 7 集为 Leon 第 9 版印刷版的最后一章，正片至此完结。Leon 官网另有第 8 章（迭代法）与第 9 章（Jordan 标准形）两章补充，视反馈再决定是否制作。
+> 第 7 集为 Leon 第 9 版印刷版的最后一章，正片至此完结。Leon 官网另有第 8 章（迭代法）与第 9 章（Jordan 标准形）两章补充，以及同济与进阶补遗篇、期末特别篇等后续规划，详见 [全课补完路线图](docs/全课补完路线图.md)。
 
 ### 期中特别篇（第 1–3 章真题精讲）
 
@@ -275,8 +275,13 @@
 AI娘线性代数课/
 ├─ README.md                 本文件
 ├─ docs/                     全部文档（制作计划与报告、视觉规范、角色与配音、B 站发布文案等）
+│  ├─ 第一章制作报告.md … 第七章制作报告.md · 第一章制作计划.md … 第七章制作计划.md
+│  ├─ 全课补完路线图.md · 第八章制作计划.md · 第九章制作计划.md · 同济与进阶补遗篇_制作计划.md
+│  ├─ 特别篇_期中试卷讲解_制作计划.md · 特别篇_期中试卷讲解_制作报告.md
+│  ├─ 特别篇_期末题目索引与考点频率.md · 特别篇_期末试卷讲解_制作计划.md
+│  ├─ 线性代数公式速查手册与高频易错清单.md · B站发布文案_标题简介标签.md · 特别篇_B站章节时间轴.md
 │  ├─ 特别篇文稿/            特别篇 1–7 逐字稿与分集资料
-│  └─ covers/                16:9 / 4:3 成品封面（ep01–ep05、spx、sp1–sp7）
+│  └─ covers/                16:9 / 4:3 成品封面（ep01–ep07、spx、sp1–sp7，共 30 张）
 ├─ engine/                   全项目唯一一份渲染引擎（各段通过 /engine/... 引用，不复制）
 │  ├─ core/                  util.js · timeline.js · stage.js · boot.js
 │  ├─ style/                 tokens.js（视觉 token）· motifs.js · kit.js
@@ -307,14 +312,17 @@ AI娘线性代数课/
 │  ├─ sfx/                   程序合成音效 wav
 │  ├─ style_ref/             视觉参考图
 │  └─ exam/                  期中真题高清裁切图
-├─ ch01/ … ch05/             第 1–5 章正片工程，每章含各分段子目录（lines.py、scene.js、tex.json、math.json 等）
-│                            （ch01/ 另含早期 p0_sample/、p1_preview/、trial/；ch03/–ch05/ 另有 common.js、_gen/；ch05/ 含 qc.txt）
+├─ ch01/ … ch07/             第 1–7 章正片工程，每章含各分段子目录（lines.py、scene.js、tex.json、math.json 等）
+│                            （ch01/ 另含早期 p0_sample/、p1_preview/、trial/；ch03/–ch07/ 另有 common.js、_gen/；ch05/–ch07/ 含 qc.txt）
+├─ ch08/                     第 8 章（迭代法）试点台词与数学验算目录（s8_1/）
+├─ sp_sup/                   同济与进阶补遗篇试点台词与数学验算目录（s1/）
 ├─ sp/                       特别篇公用组件（common.js）、原题裁切表（exam_crops.json）与讲稿/验算脚本（script/）
 ├─ spx/                      期中特别篇速成版工程（x0/–x8/、verify.py、_exp/ 等）
 ├─ sp1/ … sp7/               期中特别篇 1–7 工程（各集含 s1/–sN/ 分段；sp6/ 另有 kit.js）
-├─ ae/                       After Effects 包装工程与脚本（spx_title.aep、sp_pack_build.js、out/spx_title.mp4）
-├─ ep/                       单集包装合成脚本与章节元数据（ep_split.py / .json、sp_compose.py / .json、ep*_meta.txt、sp*_meta.txt、wm.png）
-├─ covers/                   封面底图（art/）与合成脚本（make_covers.py、interim_art.py）
+├─ sfx/                      期末特别篇速成版试点台词与数学验算目录（x0/、x1/）
+├─ ae/                       After Effects 包装工程与脚本（spx_title.aep、ep_pack_build.js、sp_pack_build.js；out/spx_title.mp4 为忽略产物未入库）
+├─ ep/                       单集包装合成脚本与章节元数据（ep_split.py / .json、sp_compose.py / .json、ep*_meta.txt、sp*_meta.txt、spx_meta.txt、wm.png）
+├─ covers/                   封面底图（art/，当前仅存 ep05–ep07、sp6–sp7 共 5 张；ep01–ep04、spx、sp1–sp5 原始底图未入库，成品均在 docs/covers/）与合成脚本（make_covers.py、interim_art.py）
 └─ tools/                    通用与发布工具
    ├─ gh_release.py          创建/更新 GitHub Releases 并幂等上传 1080p / 720p / 封面
    ├─ exam_crop.py           真题页面渲染与题干裁切
@@ -330,7 +338,7 @@ AI娘线性代数课/
 - `pipeline/_from_calc/`：早期从微积分课拷入的参考实现。
 - `assets/characters/raw/`、`assets/fonts/src/`、`.cache48/`：大体积生图原稿、源字体文件与 48 kHz 音频缓存。
 - `ep/pack/`、`ep/chk/`、`ep/cct/`、`ep/*_progress.txt`、`ep/*_filter.txt`、`ep/*_list.txt`：单集包装与 ffmpeg concat 中间文件。
-- `**/_sheets/`、`.DS_Store`、`Thumbs.db`：QA 联系表与系统临时文件。
+- `**/_sheets/`、`*.fake`、`.DS_Store`、`Thumbs.db`：QA 联系表、占位标记与系统临时文件。
 
 ## 制作与发布流程
 
@@ -352,14 +360,16 @@ $PY pipeline/prep.py ch05/s5_1a              # 转 48 kHz、调速、压停顿 �
 bash pipeline/build.sh ch05/s5_1a --jobs 3
 
 # 4. AE 包装与单集合成（先由 After Effects 渲染片头/段落卡/片尾包装，再合成为单集 mp4）
-python ep/ep_split.py 5                      # 正片第 1–5 集；特别篇 1–7 使用 python ep/sp_compose.py <1..7>
+python ep/ep_split.py 5                      # 正片第 1–7 集；特别篇 1–7 使用 python ep/sp_compose.py <1..7>
 
-# 5. 生成双比例封面（在 covers/ 下执行，成品归档至 docs/covers/）
+# 5. 生成双比例封面（在 covers/ 下执行，成品归档至 docs/covers/；注：covers/art/ 当前仅含 ep05–07、sp6–7 底图）
 (cd covers && python make_covers.py ep05)
 
-# 6. 上传 GitHub Releases（ep1–ep5 与 spx 的 1080p60 需先经 NVENC 压缩至 < 2 GiB 到 out/gh_1080p/）
-python tools/gh_release.py ep5               # 支持 --skip-missing；省略 tag 时处理全部 13 个
+# 6. 上传 GitHub Releases（ep1–ep7 与 spx 的 1080p60 需先经 NVENC 压缩至 < 2 GiB 到 out/gh_1080p/）
+python tools/gh_release.py ep5               # 支持 --skip-missing；省略 tag 时处理全部 15 个
 ```
+
+> **后续制作规划说明**：第 8–9 章、同济与进阶补遗篇及期末特别篇等后续新增内容，当前仅完成规划文档与试点台词/数学验算（`ch08/`、`sp_sup/`、`sfx/`）；后续正式制作时**配音环节待更换新声线，视频渲染迁移至 Colab 执行**。
 
 主要依赖：GPT-SoVITS v2Pro、funasr + pypinyin（ASR）、sympy（数学验算）、FFmpeg、Node.js（`mathjax-full`）、uv + Playwright（Chrome）、Pillow（封面合成）、requests（Release 上传）、Adobe After Effects（包装渲染）。
 

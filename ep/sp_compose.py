@@ -110,7 +110,7 @@ def build(e):
         files.append((body, None))
     if os.environ.get('EP_TRIAL'):
         files = files[:int(os.environ['EP_TRIAL'])]
-    files.append((add_sfx('SP%02d_End' % e), '片尾 · 下一集预告'))
+    files.append((add_sfx('SP%02d_End' % e), '片尾 · 期中加油' if e == 7 else '片尾 · 下一集预告'))
     lst = f'{EP}/sp{e}_list.txt'; meta = f'{EP}/sp{e}_meta.txt'
     T = 0; cur = None
     with open(lst, 'w', encoding='utf-8') as L:

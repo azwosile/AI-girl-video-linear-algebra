@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import shutil
 import subprocess
 import sys
 import time
@@ -23,7 +24,21 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "azwosile/AI-girl-video-linear-algebra"
 TARGET_COMMITISH = "main"
-GCM = "D:/DeepSeek Harness WorkSpace/ShunCode/resources/app/extensions/shuncode/runtime/git/mingw64/bin/git-credential-manager.exe"
+DEFAULT_GCM = "D:/DeepSeek Harness WorkSpace/ShunCode/resources/app/extensions/shuncode/runtime/git/mingw64/bin/git-credential-manager.exe"
+
+
+def resolve_gcm() -> str:
+    """优先使用环境变量 GCM_PATH 或 PATH 中的 git-credential-manager，最后回退原宿主机路径。"""
+    env_gcm = os.environ.get("GCM_PATH")
+    if env_gcm:
+        return env_gcm
+    found = shutil.which("git-credential-manager") or shutil.which("git-credential-manager.exe")
+    if found:
+        return found
+    return DEFAULT_GCM
+
+
+GCM = resolve_gcm()
 DEFAULT_PROXY = "http://127.0.0.1:7890"
 MAX_ASSET_BYTES = 2 * 1024**3  # GitHub Releases 单文件严格上限 2 GiB
 MAX_RETRIES = 4
@@ -41,7 +56,7 @@ SPECS = [
     ("ep5", "第 5 集 · 正交性", 10, "out/gh_1080p/AI-girl-LA-ep5-1080p.mp4", "out/AI娘线性代数课_第5集_正交性_720p.mp4", "docs/covers/ep05", "ep/ep5_meta.txt", True, "false"),
     ("ep6", "第 6 集 · 特征值", 11, "out/gh_1080p/AI-girl-LA-ep6-1080p.mp4", "out/AI娘线性代数课_第6集_特征值_720p.mp4", "docs/covers/ep06", "ep/ep6_meta.txt", True, "false"),
     ("ep7", "第 7 集 · 数值线性代数", 12, "out/gh_1080p/AI-girl-LA-ep7-1080p.mp4", "out/AI娘线性代数课_第7集_数值线性代数_720p.mp4", "docs/covers/ep07", "ep/ep7_meta.txt", True, "true"),
-    ("spx", "期中特别篇 · 速成版（第1–3章）", 9, "out/gh_1080p/AI-girl-LA-spx-1080p.mp4", "spx/out/特别篇速成版_期中90分钟_720p.mp4", "docs/covers/spx", "spx/out/meta.txt", True, "false"),
+    ("spx", "期中特别篇 · 速成版（第1–3章）", 9, "out/gh_1080p/AI-girl-LA-spx-1080p.mp4", "spx/out/特别篇速成版_期中90分钟_720p.mp4", "docs/covers/spx", "ep/spx_meta.txt", True, "false"),
     ("sp1", "期中特别篇 1 · 含参方程组", 7, "out/AI娘线性代数课_期中特别篇1_含参方程组.mp4", "out/AI娘线性代数课_期中特别篇1_含参方程组_720p.mp4", "docs/covers/sp1", "ep/sp1_meta.txt", False, "false"),
     ("sp2", "期中特别篇 2 · 初等矩阵、LU 与逆", 5, "out/AI娘线性代数课_期中特别篇2_初等矩阵、LU与逆.mp4", "out/AI娘线性代数课_期中特别篇2_初等矩阵、LU与逆_720p.mp4", "docs/covers/sp2", "ep/sp2_meta.txt", False, "false"),
     ("sp3", "期中特别篇 3 · 行列式", 6, "out/AI娘线性代数课_期中特别篇3_行列式.mp4", "out/AI娘线性代数课_期中特别篇3_行列式_720p.mp4", "docs/covers/sp3", "ep/sp3_meta.txt", False, "false"),
@@ -214,7 +229,7 @@ def get_github_token() -> str:
     """运行时从 Git Credential Manager 读取 GitHub Token（不落盘、不打印）。"""
     env = {**os.environ, "GCM_INTERACTIVE": "never"}
     proc = subprocess.run(
-        [GCM, "get"],
+        [resolve_gcm(), "get"],
         input="protocol=https\nhost=github.com\n\n",
         capture_output=True,
         text=True,
@@ -447,7 +462,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="上传 AI娘线性代数课 GitHub Releases")
     parser.add_argument("--skip-missing", action="store_true", help="跳过本地尚未生成的资产文件")
     parser.add_argument("--no-proxy", action="store_true", help="直连 GitHub，不使用 HTTP/HTTPS 代理")
-    parser.add_argument("tags", nargs="*", help="指定要处理的标签（如 ep1 sp1），省略则处理全部 13 个")
+    parser.add_argument("tags", nargs="*", help="指定要处理的标签（如 ep1 sp1），省略则处理全部 15 个")
     args = parser.parse_args(argv)
 
     target_tags = args.tags if args.tags else [row[0] for row in SPECS]

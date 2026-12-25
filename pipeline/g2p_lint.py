@@ -10,7 +10,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'pipeline'))
 import pron
-G = 'E:/AI/TTS/GPT-SoVITS-v2pro-20261006nvidia50x0'
+G = os.environ.get('GSV_DIR') or next(
+    (p for p in (
+        'F:/AI/TTS/GPT-SoVITS-v2pro-20261006nvidia50x0',
+        'E:/AI/TTS/GPT-SoVITS-v2pro-20261006nvidia50x0',
+    ) if Path(p).exists()),
+    'F:/AI/TTS/GPT-SoVITS-v2pro-20261006nvidia50x0',
+)
 os.chdir(G); sys.path.insert(0, G); sys.path.insert(0, G + '/GPT_SoVITS')
 from text.cleaner import clean_text
 from text.LangSegmenter import LangSegmenter

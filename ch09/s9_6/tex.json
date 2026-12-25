@@ -1,0 +1,11 @@
+{
+ "sim": "A=PJP^{-1}\\;\\Longrightarrow\\;A^k=P{\\color{#E06A3A}J^k}P^{-1},\\quad e^{tA}=P{\\color{#4FC1A6}e^{tJ}}P^{-1}",
+ "split": "J_r(\\lambda)=\\lambda I+N,\\qquad (\\lambda I)N=N(\\lambda I),\\qquad N^r=O",
+ "binom": "(\\lambda I+N)^k=\\sum_{j=0}^{\\color{#E06A3A}r-1}\\binom{k}{j}\\lambda^{k-j}N^j",
+ "j3k": "J_3(2)^k=\\begin{bmatrix}2^k&k\\cdot2^{k-1}&\\binom{k}{2}2^{k-2}\\\\0&2^k&k\\cdot2^{k-1}\\\\0&0&2^k\\end{bmatrix},\\quad J_3(2)^3={\\color{#E06A3A}\\begin{bmatrix}8&12&6\\\\0&8&12\\\\0&0&8\\end{bmatrix}}",
+ "rho": "\\rho(T)<1\\;\\Longrightarrow\\;|\\lambda|<1\\;\\Longrightarrow\\;\\binom{k}{j}\\lambda^{k-j}\\to{\\color{#4FC1A6}0}\\;\\Longrightarrow\\;T^k\\to O",
+ "expj": "e^{tJ_r(\\lambda)}=e^{\\lambda t}\\Big(I+tN+\\frac{t^2}{2!}N^2+\\cdots+\\frac{t^{r-1}}{(r-1)!}N^{r-1}\\Big)",
+ "exp23": "e^{tJ_2(\\lambda)}=e^{\\lambda t}\\begin{bmatrix}1&{\\color{#E06A3A}t}\\\\0&1\\end{bmatrix},\\qquad e^{tJ_3(\\lambda)}=e^{\\lambda t}\\begin{bmatrix}1&{\\color{#E06A3A}t}&{\\color{#4FC1A6}\\tfrac12t^2}\\\\0&1&{\\color{#E06A3A}t}\\\\0&0&1\\end{bmatrix}",
+ "ode": "A=\\begin{bmatrix}3&1\\\\-1&1\\end{bmatrix},\\quad e^{tA}=e^{2t}\\begin{bmatrix}1+t&t\\\\-t&1-t\\end{bmatrix},\\quad Y(t)={\\color{#4FC1A6}\\begin{bmatrix}(1+t)e^{2t}\\\\-te^{2t}\\end{bmatrix}}",
+ "fgen": "f(J_r(\\lambda))_{i,i+j}={\\color{#E06A3A}\\frac{f^{(j)}(\\lambda)}{j!}},\\qquad \\mathrm{Re}(\\lambda_i)<0\\Rightarrow e^{tA}\\to O"
+}

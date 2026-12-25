@@ -1,0 +1,8 @@
+{
+  "k_decomp": "\\mathbb{C}^{n} = K_{\\lambda_1} \\oplus K_{\\lambda_2} \\oplus \\cdots \\oplus K_{\\lambda_p}, \\quad K_{\\lambda_i} = \\ker\\!\\left((A - \\lambda_i I)^{m_i}\\right)",
+  "mix_a": "A = \\begin{bmatrix} 3 & -1 & 2 \\\\ 0 & 2 & 1 \\\\ 0 & 0 & 2 \\end{bmatrix}, \\quad P = \\begin{bmatrix} 1 & 0 & 1 \\\\ 1 & 1 & 0 \\\\ 0 & 1 & 0 \\end{bmatrix}",
+  "mix_b": "B = \\begin{bmatrix} 2 & 1 & -1 \\\\ 0 & 2 & 1 \\\\ 0 & 0 & 3 \\end{bmatrix} \\sim \\operatorname{diag}(J_2(2),\\, 3) \\sim A",
+  "j_thm": "A = P J P^{-1}, \\quad n_k(\\lambda) = d_k(\\lambda) - d_{k+1}(\\lambda)",
+  "twin_inv": "\\chi(\\lambda) = (\\lambda - 2)^{4}, \\quad \\operatorname{tr} = 8, \\quad \\det = 16, \\quad \\dim\\ker(A - 2I) = 2",
+  "at_sim": "J_r(\\lambda)^{T} = S^{-1} J_r(\\lambda) S \\implies A^{T} \\sim A"
+}

@@ -374,6 +374,53 @@ for k, d in enumerate(M.get('hess', [])):
     ev = list(H.eigenvals()); kind = 'min' if all(e > 0 for e in ev) else ('max' if all(e < 0 for e in ev) else 'saddle')
     chk(kind == d['kind'], f'hess[{k}] {dd}: 类型 = {kind}')
 
+# —— 第九章：Jordan 标准形与极小多项式 ——
+#   jordan[] {A, P?, J?, ranks?: {lam: [r1, r2, ...]}, minpoly?: 'expr in l'}
+#   - 给了 P 与 J：验 P 可逆（det P ≠ 0）且 P⁻¹AP == J
+#   - 给了 ranks：对每个特征值 lam，依次验 rank((A − lam·I)^m) == r_m（m = 1, 2, ...）
+#   - 给了 minpoly：验 m(A) == O，且除去任一一次因子后（即对每个不同根去掉一个重数，或验证最小次数）不再为零矩阵
+def _eval_mat_poly(A, expr):
+    poly = sp.Poly(sp.expand(expr), lam)
+    n = A.rows
+    res = sp.zeros(n, n)
+    for (deg,), coef in poly.terms():
+        res += coef * (sp.eye(n) if deg == 0 else A ** deg)
+    return sp.simplify(res)
+
+for k, d in enumerate(M.get('jordan', [])):
+    A = MxE(d['A']); dd = d.get('desc', ''); n = A.rows
+    if 'P' in d and 'J' in d:
+        Pm, Jm = MxE(d['P']), MxE(d['J'])
+        detP = sp.simplify(Pm.det())
+        chk(detP != 0, f'jordan[{k}] {dd}: P 奇异（det P = 0）')
+        if detP != 0:
+            got = sp.simplify(Pm.inv() * A * Pm)
+            chk(sp.simplify(got - Jm) == sp.zeros(n, n), f'jordan[{k}] {dd}: P⁻¹AP = {got.tolist()}，写的是 {Jm.tolist()}')
+    for lkey, rlist in d.get('ranks', {}).items():
+        lv = sp.sympify(str(lkey), locals={'I': sp.I})
+        B_ = A - lv * sp.eye(n)
+        got_r = [sp.simplify(B_ ** (m + 1)).rank() for m in range(len(rlist))]
+        chk(got_r == list(rlist), f'jordan[{k}] {dd}: rank((A − {lv}I)^m) = {got_r}，写的是 {rlist}')
+    if 'minpoly' in d:
+        mp_expr = sp.sympify(d['minpoly'], locals={'l': lam, 'I': sp.I})
+        mp_val = _eval_mat_poly(A, mp_expr)
+        chk(mp_val == sp.zeros(n, n), f'jordan[{k}] {dd}: minpoly(A) = {mp_val.tolist()} ≠ O')
+        # 验证极小性：对极小多项式的每个不同根 r，将 (l - r) 降一次后代入 A 必须非零
+        mp_poly = sp.Poly(sp.expand(mp_expr), lam)
+        roots = sp.roots(mp_poly)
+        if roots and sum(roots.values()) == mp_poly.degree():
+            for r_val in roots:
+                red_expr, rem = sp.div(mp_expr, lam - r_val, lam)
+                chk(sp.simplify(rem) == 0 and _eval_mat_poly(A, red_expr) != sp.zeros(n, n),
+                    f'jordan[{k}] {dd}: minpoly 不是极小的（去掉一次因子 (l − {r_val}) 后仍为零化多项式）')
+        else:
+            # 若无法在有理/根式上全部分解，回退对所有严格不可约因子降次检验
+            _, flist = sp.factor_list(mp_expr, lam)
+            for fac, _mult in flist:
+                red_expr, rem = sp.div(mp_expr, fac, lam)
+                chk(sp.simplify(rem) == 0 and _eval_mat_poly(A, red_expr) != sp.zeros(n, n),
+                    f'jordan[{k}] {dd}: minpoly 不是极小的（去掉因子 {fac} 后仍为零化多项式）')
+
 for m in bad: print('✗', m)
 print(f'{ok} 项通过')
 print('MATHCHECK PASS' if not bad else f'MATHCHECK FAIL {len(bad)}')

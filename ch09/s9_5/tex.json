@@ -1,0 +1,13 @@
+{
+ "ch": "p_A(t)=\\det(tI-A)\\;\\Longrightarrow\\;{\\color{#E06A3A}p_A(A)=O}",
+ "fake": "\\det(AI-A)=\\det(O)=0\\quad{\\color{#E8577A}(\\times)}",
+ "sim": "A=PJP^{-1}\\;\\Longrightarrow\\;p_A(A)=P\\,{\\color{#E06A3A}p_A(J)}\\,P^{-1}",
+ "kill": "(J_r(\\lambda)-\\lambda I)^r=N_r^r={\\color{#4FC1A6}O}",
+ "minp": "p_A(t)=\\prod_i(t-\\lambda_i)^{m_i},\\qquad m_A(t)=\\prod_i(t-\\lambda_i)^{\\color{#E06A3A}r_{\\max}(\\lambda_i)}",
+ "j4": "m_{J_{4a}}(t)=(t-2)^{\\color{#E06A3A}3},\\qquad m_{J_{4b}}(t)=(t-2)^{\\color{#4FC1A6}2}",
+ "diag": "A\\;\\mathrm{diag.}\\;\\Longleftrightarrow\\;{\\color{#4FC1A6}m_A(t)}\\;\\mathrm{has\\;no\\;repeated\\;roots}",
+ "cmp3": "\\mathrm{diag}(2,2,3):\\;(t-2)(t-3)\\quad\\mathrm{vs}\\quad J_2(2)\\oplus(3):\\;(t-2)^2(t-3)",
+ "div": "f(A)=O\\;\\Longleftrightarrow\\;m_A(t)\\mid f(t),\\qquad m_A(t)\\mid p_A(t)",
+ "fib": "A=\\begin{bmatrix}2&1\\\\1&1\\end{bmatrix},\\quad p_A(\\lambda)=\\lambda^2-3\\lambda+1=0",
+ "pow": "A^2=3A-I,\\quad A^3={\\color{#E06A3A}8A-3I}=\\begin{bmatrix}13&8\\\\8&5\\end{bmatrix},\\quad A^{-1}={\\color{#4FC1A6}3I-A}=\\begin{bmatrix}1&-1\\\\-1&2\\end{bmatrix}"
+}

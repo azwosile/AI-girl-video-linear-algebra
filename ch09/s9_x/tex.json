@@ -1,0 +1,23 @@
+{
+ "q1": "p_A(t)=p_B(t)\\;\\Longrightarrow\\;A\\sim B?",
+ "q2": "p_A=p_B\\;\\&\\;m_A=m_B\\;\\Longrightarrow\\;A\\sim B?",
+ "q3": "A\\;\\mathrm{diag.}\\;\\Longleftrightarrow\\;m_A(t)\\;\\mathrm{no\\;repeated\\;roots?}",
+ "q4": "A\\sim A^T\\;(\\forall A\\in\\mathbb C^{n\\times n})?",
+ "q5": "N^3=O\\;\\Longrightarrow\\;N=O?",
+ "q6": "\\det A\\ne0\\;\\Longrightarrow\\;A^{-1}=q(A)?",
+ "q7": "A\\in\\mathbb R^{n\\times n}\\;\\Longrightarrow\\;\\mathrm{real\\;Jordan\\;form?}",
+ "q8": "\\|E\\|=10^{-10}\\;\\Longrightarrow\\;\\mathrm{Jordan\\;blocks\\;stable?}",
+ "a1": "\\mathrm{diag}(2,2)\\;\\not\\sim\\;\\begin{bmatrix}2&1\\\\0&2\\end{bmatrix},\\quad p(t)=(t-2)^2",
+ "a2": "J_2(0)\\oplus J_2(0)\\;(\\mathrm{rank}\\,2)\\;\\not\\sim\\;J_2(0)\\oplus J_1(0)\\oplus J_1(0)\\;(\\mathrm{rank}\\,1)",
+ "a3": "r_{\\max}(\\lambda_i)=1\\;\\forall i\\;\\Longleftrightarrow\\;{\\color{#4FC1A6}J\\;\\mathrm{diagonal}}",
+ "a4": "S=\\begin{bmatrix}0&0&1\\\\0&1&0\\\\1&0&0\\end{bmatrix}:\\;S^{-1}J_3(\\lambda)S={\\color{#4FC1A6}J_3(\\lambda)^T}",
+ "a5": "N_3=\\begin{bmatrix}0&1&0\\\\0&0&1\\\\0&0&0\\end{bmatrix}\\ne O,\\quad N_3^3=O",
+ "a6": "p_A(A)=O\\;\\Longrightarrow\\;A^{-1}={\\color{#4FC1A6}\\frac{(-1)^{n-1}}{\\det A}(A^{n-1}+\\cdots+c_1I)}",
+ "a7": "R_{90^\\circ}=\\begin{bmatrix}0&-1\\\\1&0\\end{bmatrix}:\\;\\lambda={\\color{#E8577A}\\pm i\\notin\\mathbb R}",
+ "a8": "\\begin{bmatrix}0&1\\\\{\\color{#E8577A}10^{-10}}&0\\end{bmatrix}\\sim\\mathrm{diag}(10^{-5},-10^{-5})",
+ "c1A": "A_1=\\begin{bmatrix}2&1&-1\\\\-1&4&1\\\\0&0&1\\end{bmatrix},\\quad p_{A_1}(\\lambda)=-(\\lambda-1)(\\lambda-3)^2",
+ "c1P": "P=\\begin{bmatrix}1&0&1\\\\1&1&0\\\\0&0&1\\end{bmatrix},\\;\\det P=1,\\;P^{-1}A_1P={\\color{#4FC1A6}\\begin{bmatrix}3&1&0\\\\0&3&0\\\\0&0&1\\end{bmatrix}}",
+ "c2A": "A_2=\\begin{bmatrix}4&1\\\\-1&2\\end{bmatrix},\\quad P_2=\\begin{bmatrix}1&0\\\\-1&1\\end{bmatrix},\\quad J=\\begin{bmatrix}3&1\\\\0&3\\end{bmatrix}",
+ "c2p": "J^5=\\begin{bmatrix}243&405\\\\0&243\\end{bmatrix}\\;\\Longrightarrow\\;A_2^5={\\color{#E06A3A}\\begin{bmatrix}648&405\\\\-405&-162\\end{bmatrix}}",
+ "c2e": "e^{tA_2}=P_2\\,e^{3t}\\begin{bmatrix}1&t\\\\0&1\\end{bmatrix}P_2^{-1}={\\color{#4FC1A6}e^{3t}\\begin{bmatrix}1+t&t\\\\-t&1-t\\end{bmatrix}}"
+}

@@ -1,0 +1,8 @@
+{
+  "cyc_def": "Z(\\mathbf{v}; N) = \\operatorname{Span}\\{\\mathbf{v},\\, N\\mathbf{v},\\, \\dots,\\, N^{r-1}\\mathbf{v}\\}",
+  "rev_bas": "\\mathcal{B} = (N^{r-1}\\mathbf{v},\\, \\dots,\\, N\\mathbf{v},\\, \\mathbf{v}) \\implies [N]_{\\mathcal{B}} = J_r(0)",
+  "ker_chain": "\\{0\\} \\subset \\ker(N) \\subset \\ker(N^{2}) \\subset \\cdots \\subset \\ker(N^{m}) = V",
+  "dk_eq": "d_k = \\dim\\ker(N^{k}) - \\dim\\ker(N^{k-1}) = \\operatorname{rank}(N^{k-1}) - \\operatorname{rank}(N^{k})",
+  "exact_k": "n_k = d_k - d_{k+1}",
+  "nil_thm": "V = Z(\\mathbf{v}_1; N) \\oplus \\cdots \\oplus Z(\\mathbf{v}_s; N)"
+}

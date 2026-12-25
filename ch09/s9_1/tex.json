@@ -1,0 +1,11 @@
+{
+  "ch8_rem": "T = \\begin{bmatrix} \\tfrac{1}{2} & 1 \\\\ 0 & \\tfrac{1}{2} \\end{bmatrix}, \\quad T_{10/9}",
+  "shear_a": "A = \\begin{bmatrix} 2 & 1 \\\\ 0 & 2 \\end{bmatrix}, \\quad A\\mathbf{e}_2 = 2\\mathbf{e}_2 + \\mathbf{e}_1",
+  "nil_n2": "N = A - 2I = \\begin{bmatrix} 0 & 1 \\\\ 0 & 0 \\end{bmatrix}, \\quad N \\ne O,\\ N^{2} = O",
+  "nil_def": "N^{m} = O \\quad (\\text{min } m \\ge 1)",
+  "n3_pow": "N_3 = \\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0 \\end{bmatrix}, \\quad N_3^{2} = \\begin{bmatrix} 0 & 0 & 1 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}, \\quad N_3^{3} = O",
+  "eig_pf": "N\\mathbf{v} = \\lambda\\mathbf{v} \\implies \\mathbf{0} = N^{m}\\mathbf{v} = \\lambda^{m}\\mathbf{v} \\implies \\lambda = 0",
+  "mask_m": "M = P N_3 P^{-1} = \\begin{bmatrix} 0 & 0 & 1 \\\\ 1 & -1 & 2 \\\\ 1 & -1 & 1 \\end{bmatrix}",
+  "mask_pow": "M^{2} = \\begin{bmatrix} 1 & -1 & 1 \\\\ 1 & -1 & 1 \\\\ 0 & 0 & 0 \\end{bmatrix} \\ne O, \\quad M^{3} = O",
+  "nodiag_pf": "N = X O X^{-1} = O"
+}

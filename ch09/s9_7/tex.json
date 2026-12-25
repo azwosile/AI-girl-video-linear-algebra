@@ -1,0 +1,10 @@
+{
+ "a0": "A_0=\\begin{bmatrix}0&1\\\\0&0\\end{bmatrix}=J_2(0),\\qquad \\lambda_1=\\lambda_2=0",
+ "ae": "A_\\varepsilon=\\begin{bmatrix}0&1\\\\{\\color{#E8577A}10^{-10}}&0\\end{bmatrix}\\;\\Longrightarrow\\;\\lambda={\\color{#E8577A}\\pm10^{-5}}\\;(10^5\\times)",
+ "jump": "J_2(0)\\;\\xrightarrow{\\varepsilon=10^{-10}}\\;{\\color{#E8577A}\\mathrm{diag}(10^{-5},-10^{-5})}\\;(\\mathrm{diag.!})",
+ "xe": "X_\\varepsilon=\\begin{bmatrix}1&1\\\\10^{-5}&-10^{-5}\\end{bmatrix},\\qquad {\\color{#E8577A}\\mathrm{cond}_2(X_\\varepsilon)=10^5}",
+ "a3e": "\\begin{bmatrix}0&1&0\\\\0&0&1\\\\{\\color{#E8577A}10^{-12}}&0&0\\end{bmatrix}\\;\\Longrightarrow\\;|\\lambda|={\\color{#E8577A}10^{-4}}\\;(10^8\\times)",
+ "schur": "A=Q{\\color{#4FC1A6}T}Q^T,\\qquad Q^TQ=I\\;\\Longrightarrow\\;{\\color{#4FC1A6}\\mathrm{cond}_2(Q)=1}",
+ "sex": "A=\\begin{bmatrix}3&1\\\\-1&1\\end{bmatrix},\\quad Q=\\frac{1}{\\sqrt2}\\begin{bmatrix}1&1\\\\-1&1\\end{bmatrix}\\;\\Longrightarrow\\;Q^TAQ={\\color{#4FC1A6}\\begin{bmatrix}2&2\\\\0&2\\end{bmatrix}}",
+ "svd": "|\\sigma_i(A+E)-\\sigma_i(A)|\\le{\\color{#4FC1A6}\\|E\\|_2}"
+}

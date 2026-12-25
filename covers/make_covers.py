@@ -51,6 +51,7 @@ C = {
  'ep06': dict(tag='AI娘线性代数课 · EP 06', num='06', title=['特征值'], sub='那些方向不变的向量', chips=['Leon 第6章', '3B1B式图解', '零基础'], acc='gpt'),
  'ep07': dict(tag='AI娘线性代数课 · EP 07', num='07', title=['数值', '线性代数'], sub='计算机到底怎么算矩阵', chips=['Leon 第7章', '3B1B式图解', '全课完结'], acc='claude'),
  'ep08': dict(tag='AI娘线性代数课 · EP 08', num='08', title=['迭代法'], sub='Jacobi · GS · SOR · 谱半径生死线', chips=['Leon 第8章', '3B1B式图解', '大稀疏系统'], acc='ds'),
+ 'ep09': dict(tag='AI娘线性代数课 · EP 09', num='09', title=['若尔当', '标准形'], sub='规范形 · 幂零链 · 极小多项式', chips=['Leon 第9章', '3B1B式图解', '终章收官'], acc='gpt'),
  'spx': dict(tag='AI娘线性代数课 · 特别篇', num='75', title=['期中', '速成版'], sub='75 分钟 · 9 份真题 · 8 类题型', chips=['考前必看', '真题逐步讲', '考前十条'], acc='claude', stamp='救急'),
  'sp1': dict(tag='特别篇 1/7 · 期中真题精讲', num='1', title=['含参', '方程组'], sub='三张平面的三种结局', chips=['2018–19', '2024–25', '2025–26'], acc='claude'),
  'sp2': dict(tag='特别篇 2/7 · 期中真题精讲', num='2', title=['初等矩阵', 'LU 与逆'], sub='每年必考的 10 分，怎么稳拿', chips=['7/7 年必考', '乘数归位', '逆印章'], acc='ds'),

@@ -1,0 +1,8 @@
+{
+  "ker_st": "\\ker(S\\circ T)=\\{0\\} \\implies \\ker(T)=\\{0\\},\\qquad \\ker(S)\\neq\\{0\\}\\;\\text{possible}",
+  "vdm_pf": "\\det\\begin{bmatrix}1 & x_1 & x_1^2 \\\\ 1 & x_2 & x_2^2 \\\\ 1 & x_3 & x_3^2\\end{bmatrix} = (x_2-x_1)(x_3-x_1)(x_3-x_2)",
+  "vdm_val": "\\det A = \\det V(1,4,3)^T = (4-1)(3-1)(3-4) = -6",
+  "x_qr": "X = QR:\\quad R = \\begin{bmatrix}\\sqrt{3} & 0 & 0 \\\\ 0 & \\sqrt{2} & \\sqrt{2}/2 \\\\ 0 & 0 & \\sqrt{6}/2\\end{bmatrix},\\quad Q^T A Q = \\operatorname{diag}(5,-1,-1)",
+  "sym_comm": "A=A^T,\\; B=B^T,\\; (AB)^T=AB \\implies AB = B^T A^T = BA",
+  "demorgan": "(U + W)^\\perp = U^\\perp \\cap W^\\perp,\\qquad (U \\cap W)^\\perp = U^\\perp + W^\\perp"
+}

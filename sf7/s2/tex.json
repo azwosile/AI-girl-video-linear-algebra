@@ -1,0 +1,8 @@
+{
+  "rank1": "A = xy^T\\;(x,y\\neq 0) \\implies \\operatorname{rank}=1,\\; \\dim N(A)=n-1,\\; \\det A=0\\;(n\\ge 2)",
+  "det_fast": "|A\\,\\operatorname{adj}A| = |2I_3| = 8,\\qquad \\det(A^2-A+I) = 1\\cdot 1\\cdot 3 = 3",
+  "q25_fast": "|A^2 B| = 2^2\\cdot 1 = 4,\\qquad \\lambda=4,\\; k=5,\\qquad \\operatorname{rank}(A-2I)=3",
+  "cof_swap": "A^T = A \\implies A_{23} = A_{32} \\implies A_{12}+2A_{22}-A_{32} = \\det\\begin{bmatrix}1 & 1 & 2 \\\\ -2 & 2 & 4 \\\\ 2 & -1 & -2\\end{bmatrix} = 0",
+  "aug_inf": "(0,\\; 0,\\; x-1 \\mid y-1) \\implies x=1,\\; y=1,\\; x+y=2",
+  "fn_indep": "W(e^x, e^{-x}) = -2 \\neq 0,\\qquad 1 - \\sin^2 x - \\cos^2 x = 0"
+}

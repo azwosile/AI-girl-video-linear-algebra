@@ -1,0 +1,6 @@
+{
+  "q1_ab": "AB=O \\implies R(B)\\subseteq N(A) \\implies r(B) \\le n - r(A) \\implies r(A)+r(B)\\le n",
+  "q2_sum": "R(A+B)\\subseteq R(A)+R(B) \\implies r(A+B) \\le r(A)+r(B)-\\dim(R(A)\\cap R(B)) \\le r(A)+r(B)",
+  "q3_ind": "A(c_1\\mathbf{x}_1+c_2\\mathbf{x}_2+c_3\\mathbf{x}_3)=\\mathbf{0} \\xrightarrow{\\times A^{-1}} c_1\\mathbf{x}_1+c_2\\mathbf{x}_2+c_3\\mathbf{x}_3=\\mathbf{0} \\implies c_i=0",
+  "q4_ata": "A^{T}A\\mathbf{x}=\\mathbf{0} \\xrightarrow{\\mathbf{x}^{T}\\cdot} \\mathbf{x}^{T}A^{T}A\\mathbf{x} = \\|A\\mathbf{x}\\|^2 = 0 \\implies A\\mathbf{x}=\\mathbf{0}"
+}

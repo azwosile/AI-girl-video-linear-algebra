@@ -1,0 +1,8 @@
+{
+  "exist_pf": "\\mathbb{R}^m = R(A) \\oplus N(A^T) \\implies b = p + r,\\quad p = A\\hat{x},\\quad A^T r = 0",
+  "null_eq": "N(A) = N(A^T A)",
+  "null_fwd": "Ax = 0 \\implies A^T(Ax) = A^T 0 = 0 \\implies N(A) \\subseteq N(A^T A)",
+  "null_rev": "A^T A x = 0 \\implies x^T A^T A x = \\|Ax\\|^2 = 0 \\implies Ax = 0",
+  "uniq_iff": "\\text{unique }\\hat{x} \\iff N(A)=\\{0\\} \\iff \\operatorname{rank}(A)=n \\iff \\det(A^T A)>0",
+  "nonuniq_ex": "A = \\begin{bmatrix}1 & 2\\end{bmatrix},\\; b = [3] \\implies \\hat{x} = \\begin{bmatrix}3-2t \\\\ t\\end{bmatrix},\\quad p = A\\hat{x} = [3]"
+}

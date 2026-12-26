@@ -1,0 +1,33 @@
+;FFMETADATA1
+title=AI娘线性代数课 · 期末特别篇 3：最小二乘与数据拟合精讲
+artist=AI娘线性代数课
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=4200
+title=片头
+[CHAPTER]
+TIMEBASE=1/1000
+START=4200
+END=254500
+title=矛盾方程组与正规方程
+[CHAPTER]
+TIMEBASE=1/1000
+START=254500
+END=453400
+title=直线与二次曲线数据拟合
+[CHAPTER]
+TIMEBASE=1/1000
+START=453400
+END=638700
+title=QR 法与标准正交列秒杀技巧
+[CHAPTER]
+TIMEBASE=1/1000
+START=638700
+END=845400
+title=最小二乘解的存在性与唯一性
+[CHAPTER]
+TIMEBASE=1/1000
+START=845400
+END=850200
+title=片尾 · 专题收官

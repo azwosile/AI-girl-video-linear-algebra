@@ -1,0 +1,6 @@
+{
+  "rel3_eq": "\\text{Equiv: }B=PAQ \\;\\;|\\;\\; \\text{Sim: }B=S^{-1}AS \\;\\;|\\;\\; \\text{Cong: }B=C^T AC",
+  "orth_bridge": "Q^T = Q^{-1} \\implies Q^T A Q = Q^{-1} A Q = D",
+  "pd5_ex": "A = \\begin{bmatrix}2 & 1 \\\\ 1 & 2\\end{bmatrix}:\\; \\Delta=(2,3),\\; \\lambda=(1,3),\\; D=(2,\\tfrac{3}{2}),\\; A^{-1}=\\tfrac{1}{3}\\begin{bmatrix}2 & -1 \\\\ -1 & 2\\end{bmatrix}",
+  "inv9_ex": "A = \\begin{bmatrix}2 & 1 \\\\ 1 & 3\\end{bmatrix}:\\; \\det A = 5 \\neq 0 \\iff \\operatorname{rank}=2 \\iff N(A)=\\{0\\} \\iff A^T A > 0"
+}

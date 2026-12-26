@@ -1,0 +1,8 @@
+{
+  "ce_det": "\\det(I_2 + I_2) = \\det(2I_2) = 4 \\neq 1 + 1 = 2",
+  "ce_elem": "E = \\begin{bmatrix}2 & 0 \\\\ 0 & 1\\end{bmatrix}:\\; \\det E = 2 \\neq \\pm 1,\\quad E \\sim_r I_2",
+  "ce_ab": "A = \\begin{bmatrix}0 & 1 \\\\ 0 & 0\\end{bmatrix},\\; B = \\begin{bmatrix}1 & 0 \\\\ 0 & 0\\end{bmatrix} \\implies AB = O,\\; BA = A \\neq O",
+  "ce_tri": "\\begin{bmatrix}0 & 1 \\\\ 0 & 0\\end{bmatrix} + \\begin{bmatrix}0 & 0 \\\\ 1 & 0\\end{bmatrix} = \\begin{bmatrix}0 & 1 \\\\ 1 & 0\\end{bmatrix},\\quad W(1, x, e^x) = e^x \\neq 0",
+  "ce_sim": "B = S^{-1}AS:\\; \\operatorname{tr}(A+I) = \\operatorname{tr}A + n \\neq \\operatorname{tr}A",
+  "ce_box": "J = \\begin{bmatrix}2 & 1 \\\\ 0 & 2\\end{bmatrix}\\;(\\dim E_2 = 1),\\qquad -I_2\\;(\\det=1>0,\\;\\lambda=-1)"
+}

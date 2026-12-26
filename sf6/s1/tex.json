@@ -1,0 +1,8 @@
+{
+  "q1_det": "\\det A = 3 - 3x = 0 \\implies x=1, \\qquad y-1=0 \\implies y=1 \\implies x+y=2",
+  "q2_det": "\\det A = -(\\lambda - 1)(\\lambda + 3) = 0 \\implies \\lambda = 1\\text{ (inconsistent)},\\; \\lambda = -3\\text{ (inf. sol)}",
+  "q2_sol": "\\mathbf{x} = \\begin{bmatrix}3\\\\-1\\\\0\\end{bmatrix} + t\\begin{bmatrix}5\\\\-1\\\\1\\end{bmatrix} \\quad (t\\in\\mathbb{R})",
+  "q3_det": "\\det M = (t+1)(2-t)=0 \\implies t=-1\\ (0=5),\\; t=2\\ (0=-8)\\text{ both inconsistent}",
+  "q3_var": "b_3=+4,\\; t=2 \\implies S=\\operatorname{Span}\\{\\boldsymbol{\\alpha}_1,\\boldsymbol{\\alpha}_2\\}, \\quad S^{\\perp}=\\operatorname{Span}\\{(1,0,-1)^{T}\\}",
+  "q4_blk": "A_2^{-1}B_2 = \\frac{1}{8}\\begin{bmatrix}3&-1\\\\-1&3\\end{bmatrix}\\begin{bmatrix}5&-1\\\\3&3\\end{bmatrix} = \\begin{bmatrix}\\tfrac{3}{2}&-\\tfrac{3}{4}\\\\\\tfrac{1}{2}&\\tfrac{5}{4}\\end{bmatrix}, \\quad X=\\begin{bmatrix}0&0\\\\0&0\\\\\\tfrac{3}{2}&-\\tfrac{3}{4}\\\\\\tfrac{1}{2}&\\tfrac{5}{4}\\end{bmatrix}"
+}

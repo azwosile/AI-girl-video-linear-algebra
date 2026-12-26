@@ -1,0 +1,6 @@
+{
+  "q1_eb": "E = \\begin{bmatrix}1&0&0\\\\0&1&0\\\\1&0&1\\end{bmatrix}, \\quad EA=B, \\quad \\operatorname{rank}(A+B)=3",
+  "q2_paq": "P A Q = \\begin{bmatrix}1&-1&0\\\\0&1&0\\\\0&-2&1\\end{bmatrix} A \\begin{bmatrix}1&0&-1\\\\0&1&-1\\\\0&0&1\\end{bmatrix} = \\begin{bmatrix}1&0&0\\\\0&1&0\\\\0&0&0\\end{bmatrix} = \\operatorname{diag}(E_2,0)",
+  "q3_adj": "r(A^{*}) = \\begin{cases} n, & r(A)=n \\\\ 1, & r(A)=n-1 \\\\ 0, & r(A)\\le n-2 \\end{cases}",
+  "q4_bad": "N(U)=\\operatorname{Span}\\{(-1,-1,1)^{T}\\} \\;\\neq\\; N(PAQ)=\\operatorname{Span}\\{(0,0,1)^{T}\\}"
+}

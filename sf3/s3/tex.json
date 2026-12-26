@@ -1,0 +1,8 @@
+{
+  "qr_collapse": "(QR)^T(QR)\\hat{x} = (QR)^T b \\implies R^T R\\hat{x} = R^T Q^T b \\implies R\\hat{x} = Q^T b",
+  "q23_mat": "A = \\begin{bmatrix}1/2 & -1/2 \\\\ 1/2 & -1/2 \\\\ 1/2 & 1/2 \\\\ 1/2 & 1/2\\end{bmatrix},\\qquad A^T A = I_2",
+  "q23_ans": "\\hat{x} = A^T b = \\begin{bmatrix}2 \\\\ -2\\end{bmatrix},\\qquad r = \\begin{bmatrix}2 & -2 & 0 & 0\\end{bmatrix}^T \\perp A",
+  "q20_qr": "Q = \\frac{1}{5}\\begin{bmatrix}1 & -2 \\\\ 2 & 1 \\\\ 2 & -4 \\\\ 4 & 2\\end{bmatrix},\\quad R = \\begin{bmatrix}5 & -2 \\\\ 0 & 4\\end{bmatrix},\\quad b = \\begin{bmatrix}-1 \\\\ 1 \\\\ 1 \\\\ 2\\end{bmatrix}",
+  "q20_qtb": "Q^T b = \\begin{bmatrix}11/5 \\\\ 3/5\\end{bmatrix} \\implies \\begin{bmatrix}5 & -2 \\\\ 0 & 4\\end{bmatrix}\\begin{bmatrix}\\hat{x}_1 \\\\ \\hat{x}_2\\end{bmatrix} = \\begin{bmatrix}11/5 \\\\ 3/5\\end{bmatrix}",
+  "q20_ans": "\\hat{x}_2 = \\frac{3}{20} = 0.15,\\qquad \\hat{x}_1 = \\frac{1}{2} = 0.5"
+}

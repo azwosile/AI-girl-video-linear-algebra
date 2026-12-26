@@ -1,0 +1,4 @@
+{
+  "q1_svd": "A_{m\\times n} = U \\Sigma V^{T}, \\qquad \\sigma_1 = 3\\sqrt{5},\\; \\sigma_2 = \\sqrt{5}, \\qquad A^{+}=V\\Sigma^{+}U^{T}",
+  "q2_cond": "\\operatorname{cond}_2(A) = \\frac{\\sigma_{\\max}}{\\sigma_{\\min}}, \\qquad \\operatorname{cond}_2(A^{T}A) = \\operatorname{cond}_2(A)^{2}, \\qquad \\operatorname{cond}_2(Q)=1"
+}

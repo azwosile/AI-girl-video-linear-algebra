@@ -1,0 +1,38 @@
+;FFMETADATA1
+title=AI娘线性代数课 · 期末特别篇 6：全学期综合、矩阵等价标准形与证明压轴
+artist=AI娘线性代数课
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=4200
+title=片头
+[CHAPTER]
+TIMEBASE=1/1000
+START=4200
+END=264700
+title=期末中的含参方程组与矩阵方程
+[CHAPTER]
+TIMEBASE=1/1000
+START=264700
+END=490700
+title=期末中的四基本子空间与 RREF
+[CHAPTER]
+TIMEBASE=1/1000
+START=490700
+END=706000
+title=同济核心演练 · 矩阵等价标准形 PAQ 与非零子式
+[CHAPTER]
+TIMEBASE=1/1000
+START=706000
+END=915800
+title=全学期高频证明压轴精讲
+[CHAPTER]
+TIMEBASE=1/1000
+START=915800
+END=1085600
+title=拓展衔接 · SVD 与数值线代速览提示
+[CHAPTER]
+TIMEBASE=1/1000
+START=1085600
+END=1090400
+title=片尾 · 专题收官

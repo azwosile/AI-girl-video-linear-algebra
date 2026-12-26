@@ -1,0 +1,11 @@
+{
+  "q1_xd": "A = \\begin{bmatrix}1&0&0\\\\0&1&0\\\\1&1&2\\end{bmatrix}, \\; X = \\begin{bmatrix}-1&-1&0\\\\1&0&0\\\\0&1&1\\end{bmatrix}, \\; X^{-1} = \\begin{bmatrix}0&1&0\\\\-1&-1&0\\\\1&1&1\\end{bmatrix}",
+  "q1_a6": "A^{6} = X\\operatorname{diag}(1,1,2^{6})X^{-1} = \\begin{bmatrix}1&0&0\\\\0&1&0\\\\63&63&64\\end{bmatrix}",
+  "q2_xd": "A = \\begin{bmatrix}1&0&0\\\\1&1&-1\\\\1&2&-2\\end{bmatrix}, \\quad D = \\operatorname{diag}(1, 0, -1)",
+  "q2_a7": "D^{7} = \\operatorname{diag}(1^{7}, 0^{7}, (-1)^{7}) = D \\implies A^{7} = X D^{7} X^{-1} = A",
+  "q3_a": "A = \\begin{bmatrix}-3&2&4\\\\2&-6&2\\\\4&2&-3\\end{bmatrix}, \\; A+7I = \\begin{bmatrix}4&2&4\\\\2&1&2\\\\4&2&4\\end{bmatrix} \\implies \\lambda = 2, -7, -7",
+  "q3_p": "A^{122} = \\frac{2^{122}-7^{122}}{9}\\begin{bmatrix}4&2&4\\\\2&1&2\\\\4&2&4\\end{bmatrix} + 7^{122} I_3",
+  "q3_phi": "\\lambda(A^{2}-A):\\; 2^{2}-2 = 2,\\quad (-7)^{2}-(-7) = 56,\\, 56",
+  "q4_err": "\\varphi(-3) = (-3)^{10} + (-3)^{7} + 5(-3) = 59049 - 2187 - 15 = 56847",
+  "q5_sum": "\\det(A^{2}+3I) = 4\\cdot 7\\cdot 3 = 84 \\qquad X^{-1} = X \\Rightarrow A^{100}"
+}

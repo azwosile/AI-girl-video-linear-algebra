@@ -1,0 +1,9 @@
+{
+  "p1_def": "0 \\text{ is eig} \\iff \\exists x\\ne 0,\\; Ax=0 \\iff A \\text{ singular}",
+  "p1_det": "\\det A = \\prod_{i=1}^{n}\\lambda_i \\ne 0 \\iff \\lambda_i \\ne 0\\; (\\forall i)",
+  "p1_inv": "Ax = \\lambda x\\;(x\\ne 0,\\; \\lambda\\ne 0) \\implies A^{-1}x = \\frac{1}{\\lambda}x",
+  "p2_diag": "A = X D X^{-1} \\implies A^{-1} = (X D X^{-1})^{-1} = X D^{-1} X^{-1}",
+  "p2_ex": "A = \\begin{bmatrix}4&1\\\\2&3\\end{bmatrix}\\;(\\lambda=5,2) \\quad\\Longleftrightarrow\\quad A^{-1} = \\frac{1}{10}\\begin{bmatrix}3&-1\\\\-2&4\\end{bmatrix}\\;(\\lambda=\\tfrac{1}{5},\\tfrac{1}{2})",
+  "p3_sys": "\\begin{cases} c_1\\xi_1 + c_2\\xi_2 = 0 \\\\ c_1\\lambda_1\\xi_1 + c_2\\lambda_2\\xi_2 = 0 \\end{cases}",
+  "p3_sub": "c_2(\\lambda_2 - \\lambda_1)\\xi_2 = 0 \\quad (\\lambda_2 \\ne \\lambda_1,\\; \\xi_2 \\ne 0) \\implies c_2 = c_1 = 0"
+}

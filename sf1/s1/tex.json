@@ -1,0 +1,9 @@
+{
+  "q1_rref": "A = \\begin{bmatrix}1&-1&-1\\\\1&1&1\\end{bmatrix} \\to \\begin{bmatrix}1&0&0\\\\0&1&1\\end{bmatrix}, \\quad \\ker(L)=\\operatorname{Span}\\{(0,-1,1)^{T}\\}",
+  "q1_ran": "\\det[\\mathbf{b}_1,\\mathbf{b}_2]=\\det\\begin{bmatrix}1&-1\\\\1&1\\end{bmatrix}=2\\neq 0 \\implies \\operatorname{Im}(L)=\\mathbb{R}^2",
+  "q2_sperp": "S^\\perp = N\\!\\begin{bmatrix}1&1&-1\\\\3&1&0\\end{bmatrix} = \\operatorname{Span}\\{(-1,3,2)^{T}\\}",
+  "q2_ker": "A = \\begin{bmatrix}2&0&-1\\\\1&1&0\\end{bmatrix} \\to \\begin{bmatrix}1&0&-\\tfrac{1}{2}\\\\0&1&\\tfrac{1}{2}\\end{bmatrix} \\implies \\ker(L)=\\operatorname{Span}\\{(1,-1,2)^{T}\\}",
+  "q2_ls": "L(\\mathbf{s}_1)=\\begin{bmatrix}3\\\\2\\end{bmatrix},\\; L(\\mathbf{s}_2)=\\begin{bmatrix}6\\\\4\\end{bmatrix}=2L(\\mathbf{s}_1) \\implies \\dim L(S)=1",
+  "q2_kern": "\\mathbf{s}_2 - 2\\mathbf{s}_1 = (1,-1,2)^{T} \\in \\ker(L)",
+  "q2_ran": "\\det\\begin{bmatrix}2&0\\\\1&1\\end{bmatrix}=2\\neq 0 \\implies L(\\mathbb{R}^3)=\\mathbb{R}^2"
+}

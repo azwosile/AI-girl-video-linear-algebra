@@ -1,0 +1,9 @@
+{
+  "q1_inj": "T(\\mathbf{v}_1)=T(\\mathbf{v}_2) \\iff T(\\mathbf{v}_1-\\mathbf{v}_2)=\\mathbf{0} \\iff \\mathbf{v}_1-\\mathbf{v}_2\\in\\ker(T)=\\{\\mathbf{0}\\}",
+  "q1_rn": "\\dim\\ker(T) + \\dim\\operatorname{Im}(T) = \\dim V = n",
+  "q1_inf": "D(p)=p'\\ (\\text{surj, not inj}), \\qquad R(p)=xp(x)\\ (\\text{inj, not surj}) \\quad\\text{on}\\ P_\\infty",
+  "q2_iso": "\\ker(T)=\\{\\mathbf{0}\\} \\iff A[\\mathbf{x}]_\\alpha=\\mathbf{0}\\text{ only }\\mathbf{0} \\iff N(A)=\\{\\mathbf{0}\\}",
+  "q2_ex": "A_1=\\begin{bmatrix}1&0\\\\0&1\\\\1&1\\end{bmatrix}\\ (r=2,n=2), \\quad A_2=\\begin{bmatrix}1&0&1\\\\0&1&1\\end{bmatrix}\\ (r=2,n=3), \\quad A_3=\\begin{bmatrix}1&1&0\\\\0&1&1\\\\0&0&1\\end{bmatrix}",
+  "q3_det": "\\det(2I_2)=2^2\\det(I_2)=4 \\neq 2\\det(I_2)=2, \\qquad \\det(E_{11}+E_{22})=1\\neq 0+0",
+  "q4_iso": "V \\cong W \\iff \\dim V = \\dim W \\qquad (P_n \\cong \\mathbb{R}^n)"
+}

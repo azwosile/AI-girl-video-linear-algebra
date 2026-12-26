@@ -1,0 +1,9 @@
+{
+  "q1_mat": "L(a+bx+cx^2) = (a-b) + (b-2c)x + cx^2 \\implies M = \\begin{bmatrix}1&-1&0\\\\0&1&-2\\\\0&0&1\\end{bmatrix},\\; \\det M = 1",
+  "q1_ans": "\\ker(L) = \\{0\\}\\ (\\dim=0), \\qquad L(P_3) = P_3\\ (\\dim=3)",
+  "q2_lp": "L(p) = (a_1 + 2a_2) + (2a_2 + 6a_3)x + 3a_3 x^2",
+  "q2_mat": "M = \\begin{bmatrix}0&1&2&0\\\\0&0&2&6\\\\0&0&0&3\\\\0&0&0&0\\end{bmatrix} \\implies \\ker(L) = \\operatorname{Span}\\{1\\}\\ (\\dim=1)",
+  "q2_ls": "L(S)=\\operatorname{Span}\\{1,\\,2+2x,\\,6x+3x^2\\}=P_3\\ (\\dim=3), \\quad S\\cap\\ker(L)=\\{0\\}",
+  "q3_lin": "L(\\alpha p + \\beta q) = x(\\alpha p + \\beta q)' = \\alpha L(p) + \\beta L(q)",
+  "q3_mat": "A = \\begin{bmatrix}0&0&-2\\\\0&1&0\\\\0&0&2\\end{bmatrix} = S^{-1}MS, \\quad M=\\operatorname{diag}(0,1,2),\\; S=\\begin{bmatrix}1&0&1\\\\0&1&0\\\\0&0&1\\end{bmatrix}"
+}

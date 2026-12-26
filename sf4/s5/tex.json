@@ -1,0 +1,8 @@
+{
+  "ineq": "1 \\le m_g(\\lambda) = n - \\operatorname{rank}(A - \\lambda I) \\le m_a(\\lambda)",
+  "j2": "A = \\begin{bmatrix}2 & 1 \\\\ 0 & 2\\end{bmatrix}:\\; m_a(2) = 2,\\quad m_g(2) = 2 - \\operatorname{rank}\\begin{bmatrix}0&1\\\\0&0\\end{bmatrix} = 1 < 2",
+  "j3": "J_2(2)\\oplus(3) = \\begin{bmatrix}2&1&0\\\\0&2&0\\\\0&0&3\\end{bmatrix}, \\qquad J_3(2) = \\begin{bmatrix}2&1&0\\\\0&2&1\\\\0&0&2\\end{bmatrix}",
+  "m3_a": "A = \\begin{bmatrix}1 & 2 & 1 \\\\ 0 & 3 & 1 \\\\ 0 & 5 & -1\\end{bmatrix} \\implies \\lambda = 1,\\, 4,\\, -2",
+  "m3_sh": "Ax = \\lambda x \\implies (A + 3I)x = (\\lambda + 3)x \\quad (\\lambda+3 = 4,\\, 7,\\, 1)",
+  "m3_tr": "\\operatorname{tr}(A) = 3 \\ne 6 = \\operatorname{tr}(A + I) \\implies A \\not\\sim A + I"
+}

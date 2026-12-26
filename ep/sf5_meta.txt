@@ -1,0 +1,43 @@
+;FFMETADATA1
+title=AI娘线性代数课 · 期末特别篇 5：实对称、二次型、正定与同济核心补强
+artist=AI娘线性代数课
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=4200
+title=片头
+[CHAPTER]
+TIMEBASE=1/1000
+START=4200
+END=237600
+title=实对称矩阵正交对角化 QᵀAQ = D
+[CHAPTER]
+TIMEBASE=1/1000
+START=237600
+END=444400
+title=正定二次型与含参正定判定
+[CHAPTER]
+TIMEBASE=1/1000
+START=444400
+END=639500
+title=LDLᵀ 与 Cholesky 分解
+[CHAPTER]
+TIMEBASE=1/1000
+START=639500
+END=917000
+title=同济核心演练 · 拉格朗日配方法化标准形
+[CHAPTER]
+TIMEBASE=1/1000
+START=917000
+END=1153300
+title=同济核心演练 · 合同矩阵、规范形与惯性定理
+[CHAPTER]
+TIMEBASE=1/1000
+START=1153300
+END=1407800
+title=二次型与正定高频判断题专练
+[CHAPTER]
+TIMEBASE=1/1000
+START=1407800
+END=1412600
+title=片尾 · 专题收官

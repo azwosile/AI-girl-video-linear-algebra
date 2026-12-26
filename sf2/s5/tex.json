@@ -1,0 +1,7 @@
+{
+  "q1_rot": "R^{T}R = \\begin{bmatrix}\\cos\\theta&\\sin\\theta\\\\-\\sin\\theta&\\cos\\theta\\end{bmatrix}\\begin{bmatrix}\\cos\\theta&-\\sin\\theta\\\\\\sin\\theta&\\cos\\theta\\end{bmatrix} = I_2 \\implies R^{-1}=R^{T}",
+  "q2_par": "c_i = \\mathbf{x}_i^{T}\\mathbf{y}, \\qquad \\|\\mathbf{y}\\|^2 = \\|c_1\\mathbf{x}_1+c_2\\mathbf{x}_2\\|^2 = c_1^2 + c_2^2 = y_1^2 + y_2^2",
+  "q3_eig": "\\|Q\\mathbf{x}\\|^2 = \\mathbf{x}^{T}Q^{T}Q\\mathbf{x} = \\|\\mathbf{x}\\|^2 = \\lambda^2\\|\\mathbf{x}\\|^2 \\implies |\\lambda|=1",
+  "q3_ind": "\\langle \\sum c_j\\mathbf{v}_j,\\, \\mathbf{v}_i\\rangle = c_i\\langle\\mathbf{v}_i,\\mathbf{v}_i\\rangle = 0 \\xrightarrow{\\|\\mathbf{v}_i\\|^2>0} c_i=0",
+  "q4_dual": "(U + W)^{\\perp} = U^{\\perp} \\cap W^{\\perp}, \\qquad (U \\cap W)^{\\perp} = U^{\\perp} + W^{\\perp}"
+}

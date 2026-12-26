@@ -1,0 +1,38 @@
+;FFMETADATA1
+title=AI娘线性代数课 · 期末特别篇 2：正交性、正交补与 Gram–Schmidt / QR 精讲
+artist=AI娘线性代数课
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=4200
+title=片头
+[CHAPTER]
+TIMEBASE=1/1000
+START=4200
+END=276900
+title=点积、夹角、投影与平面方程
+[CHAPTER]
+TIMEBASE=1/1000
+START=276900
+END=558600
+title=正交补 S⊥ 与四基本子空间
+[CHAPTER]
+TIMEBASE=1/1000
+START=558600
+END=808700
+title=Gram–Schmidt 构造标准正交基
+[CHAPTER]
+TIMEBASE=1/1000
+START=808700
+END=1085500
+title=完整 A = QR 分解精讲
+[CHAPTER]
+TIMEBASE=1/1000
+START=1085500
+END=1371000
+title=正交矩阵与正交组理论证明
+[CHAPTER]
+TIMEBASE=1/1000
+START=1371000
+END=1375800
+title=片尾 · 专题收官

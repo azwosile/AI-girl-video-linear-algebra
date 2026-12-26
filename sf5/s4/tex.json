@@ -1,0 +1,6 @@
+{
+  "c19_lag": "C_{19} = \\begin{bmatrix}1 & -1 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & 1 & -1\\end{bmatrix},\\quad \\det C_{19} = -1,\\quad C_{19}^T A_{19} C_{19} = \\operatorname{diag}(1, -2, 2)",
+  "c23_lag": "C_{23} = P_{23}^{-1} = \\begin{bmatrix}1/2 & -1/6 & 2/3 \\\\ 0 & 1/3 & -1/3 \\\\ 0 & 0 & 1\\end{bmatrix},\\quad \\det C_{23} = \\frac{1}{6},\\quad C_{23}^T A_{23} C_{23} = \\operatorname{diag}(1, 1, 3)",
+  "ag_mat": "g = 2x_1x_2 + 2x_1x_3 - 2x_2x_3,\\quad A_g = \\begin{bmatrix}0 & 1 & 1 \\\\ 1 & 0 & -1 \\\\ 1 & -1 & 0\\end{bmatrix}",
+  "cg_lag": "C_g = \\begin{bmatrix}1 & 1 & 1 \\\\ 1 & -1 & -1 \\\\ 0 & 0 & 1\\end{bmatrix},\\quad \\det C_g = -2,\\quad C_g^T A_g C_g = \\operatorname{diag}(2, -2, 2)"
+}

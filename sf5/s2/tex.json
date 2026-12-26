@@ -1,0 +1,9 @@
+{
+  "pd_def": "\\forall x \\neq 0:\\; x^T A x > 0 \\iff \\lambda_i > 0 \\iff \\Delta_k > 0",
+  "char24": "\\det(A - \\lambda I) = -\\lambda(\\lambda - 8)(\\lambda + 1) = 0 \\implies \\lambda = 0, 8, -1",
+  "a22": "A(t) = \\begin{bmatrix}1 & t & -1 \\\\ t & 4 & 2 \\\\ -1 & 2 & 4\\end{bmatrix}",
+  "hur22": "\\Delta_1 = 1 > 0,\\quad \\Delta_2 = 4 - t^2 > 0,\\quad \\Delta_3 = -4(t+2)(t-1) > 0",
+  "ans22": "-2 < t < 1",
+  "sis_s67": "\\Delta_1 = 1,\\; \\Delta_2 = 1-a^2 > 0,\\; \\Delta_3 = -a(5a+4) > 0 \\implies -\\tfrac{4}{5} < a < 0",
+  "semi_bad": "A = \\begin{bmatrix}0 & 0 \\\\ 0 & -1\\end{bmatrix}:\\; \\Delta_1 = 0,\\; \\Delta_2 = 0,\\; \\lambda_2 = -1 < 0"
+}

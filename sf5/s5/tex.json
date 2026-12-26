@@ -1,0 +1,6 @@
+{
+  "cong_def": "x = Cy\\;(\\det C \\neq 0) \\implies x^T A x = y^T (C^T A C) y,\\quad B = C^T A C",
+  "canon_form": "y_i = \\frac{w_i}{\\sqrt{|d_i|}} \\;\\longrightarrow\\; w_1^2 + \\cdots + w_p^2 - w_{p+1}^2 - \\cdots - w_{p+q}^2 = \\operatorname{diag}(I_p, -I_q, O)",
+  "m2_m1": "M_2 = \\begin{bmatrix}0 & 1 & 0 \\\\ 1 & 0 & 0 \\\\ 0 & 0 & 1\\end{bmatrix}\\;(\\operatorname{tr}=1,\\det=-1) \\quad\\text{vs}\\quad M_1 = \\operatorname{diag}(2, 4, -2)\\;(\\operatorname{tr}=4,\\det=-16)",
+  "c_witness": "C = \\begin{bmatrix}1 & 0 & 1 \\\\ 1 & 0 & -1 \\\\ 0 & 2 & 0\\end{bmatrix}\\;(\\det C = 4) \\implies C^T M_2 C = \\operatorname{diag}(2, 4, -2) = M_1"
+}

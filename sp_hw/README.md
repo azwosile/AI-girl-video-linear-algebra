@@ -2,6 +2,8 @@
 
 本目录用于承载独立特别篇 **《Leon 课后建议习题补完篇》**，对应教材主线为 Leon《Linear Algebra with Applications》第 9 版（第 1–6 章最终核定的 **25 组建议习题**，不含第 6.2 节，100% 契合本校第 6 章 PPT 范围与期末考纲），与已冻结的 25 集成片（`ch01`–`ch09`、`spx`/`sp1`–`sp7`、`sfx`/`sf1`–`sf7`）完全解耦。
 
+- **GitHub Release 成片下载**：[sp_hw](https://github.com/azwosile/AI-girl-video-linear-algebra/releases/tag/sp_hw)（1080p60 / 720p60 双码率成片 `18:54` 与 16:9 / 4:3 封面）
+- **制作报告**：[docs/特别篇_Leon建议习题补完篇_制作报告.md](../docs/特别篇_Leon建议习题补完篇_制作报告.md)
 - **配套制作计划**：[docs/特别篇_Leon建议习题补完篇_制作计划.md](../docs/特别篇_Leon建议习题补完篇_制作计划.md)
 - **配套全解与 25 集精确索引**：[docs/Leon课后建议习题精解与视频索引手册.md](../docs/Leon课后建议习题精解与视频索引手册.md)
 
@@ -51,4 +53,4 @@ node pipeline/test/dryrun.mjs sp_hw/s3
 node pipeline/test/dryrun.mjs sp_hw/s4
 ```
 
-> 说明：本目录 4 段均采用 100% 纯 Canvas 2D 构成主义矢量渲染，直接复用 `/engine/` 与 `/sfx/common.js`（0 WebGL、0 版权原图依赖），已处于可直接接入 Fish Audio 配音与 Colab 渲染的工程就绪态。
+> 说明：本目录 4 段均采用 100% 纯 Canvas 2D 构成主义矢量渲染，直接复用 `/engine/` 与 `/sfx/common.js`（0 WebGL、0 版权原图依赖）；全 4 段已完成 Fish Audio（`s2.1-pro-free`）配音、Paraformer-large 全量 ASR 复核、Colab 渲染与双码率封装，并发布至 [Release `sp_hw`](https://github.com/azwosile/AI-girl-video-linear-algebra/releases/tag/sp_hw)。

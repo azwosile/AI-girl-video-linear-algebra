@@ -1,0 +1,13 @@
+{
+  "span_32": "\\left[\\begin{array}{cc|c|c}-1&3&2&-9\\\\2&4&6&-2\\\\3&2&6&5\\end{array}\\right] \\longrightarrow \\left[\\begin{array}{cc|c|c}1&-3&-2&9\\\\0&1&1&-2\\\\0&0&1&0\\end{array}\\right]",
+  "trans_q7": "S = V^{-1}W \\implies W = V S = \\begin{bmatrix}1&2\\\\2&3\\end{bmatrix}\\begin{bmatrix}3&5\\\\1&-2\\end{bmatrix} = \\begin{bmatrix}5&1\\\\9&4\\end{bmatrix}",
+  "trans_q8": "S = U^{-1}V \\implies U = V S^{-1} = \\begin{bmatrix}2&1\\\\6&4\\end{bmatrix}\\begin{bmatrix}1/2&-1/2\\\\-1&2\\end{bmatrix} = \\begin{bmatrix}0&1\\\\-1&5\\end{bmatrix}",
+  "op_42q8": "M = \\begin{bmatrix}1&1&1\\\\2&0&1\\\\0&-2&-1\\end{bmatrix},\\quad Y^{-1} = \\begin{bmatrix}0&0&1\\\\0&1&-1\\\\1&-1&0\\end{bmatrix}",
+  "op_42q8ex": "x=\\begin{bmatrix}7\\\\5\\\\2\\end{bmatrix} \\xrightarrow{Y^{-1}} \\begin{bmatrix}2\\\\3\\\\2\\end{bmatrix} \\xrightarrow{M} \\begin{bmatrix}7\\\\6\\\\-8\\end{bmatrix} \\xrightarrow{Y} L(x)=\\begin{bmatrix}5\\\\13\\\\7\\end{bmatrix}",
+  "op_42q18": "A = F^{-1}[L(u_1)\\ L(u_2)\\ L(u_3)] = \\begin{bmatrix}-1&-2\\\\1&1\\end{bmatrix}\\begin{bmatrix}1&3&0\\\\2&0&-2\\end{bmatrix} = \\begin{bmatrix}-5&-3&4\\\\3&3&-2\\end{bmatrix}",
+  "sub_52": "U = \\begin{bmatrix}1&0&0&0\\\\0&1&0&0\\\\0&0&1&1\\\\0&0&0&0\\end{bmatrix},\\quad N(A)=\\operatorname{Span}\\{\\begin{bmatrix}0\\\\0\\\\-1\\\\1\\end{bmatrix}\\},\\quad N(A^T)=\\operatorname{Span}\\{\\begin{bmatrix}-1\\\\-1\\\\-1\\\\1\\end{bmatrix}\\}",
+  "lsq_53": "A^T A = \\begin{bmatrix}3&0&1\\\\0&3&1\\\\1&1&4\\end{bmatrix},\\quad A^T b = \\begin{bmatrix}6\\\\3\\\\7\\end{bmatrix} \\implies \\hat{x} = \\begin{bmatrix}8/5\\\\3/5\\\\6/5\\end{bmatrix}",
+  "qr_56a": "A = \\begin{bmatrix}-1&3\\\\1&5\\end{bmatrix} = \\frac{1}{\\sqrt{2}}\\begin{bmatrix}-1&1\\\\1&1\\end{bmatrix}\\begin{bmatrix}\\sqrt{2}&\\sqrt{2}\\\\0&4\\sqrt{2}\\end{bmatrix}",
+  "qr_56q3": "Q = \\frac{1}{3}\\begin{bmatrix}1&2&-2\\\\2&1&2\\\\-2&2&1\\end{bmatrix},\\quad R = \\begin{bmatrix}3&2&1\\\\0&5&2\\\\0&0&1\\end{bmatrix}",
+  "qr_56q8": "u_1 = \\frac{1}{5}\\begin{bmatrix}4\\\\2\\\\2\\\\1\\end{bmatrix},\\quad u_2 = \\frac{1}{5}\\begin{bmatrix}1\\\\-2\\\\-2\\\\4\\end{bmatrix},\\quad u_3 = \\frac{1}{\\sqrt{2}}\\begin{bmatrix}0\\\\1\\\\-1\\\\0\\end{bmatrix}"
+}

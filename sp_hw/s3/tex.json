@@ -1,0 +1,13 @@
+{
+  "eig_61i": "\\det(A-\\lambda I) = -\\lambda(\\lambda-1)(\\lambda-2) = 0 \\implies \\lambda = 0,\\,1,\\,2",
+  "vec_61i": "E_0=\\operatorname{Span}\\{\\begin{bmatrix}1\\\\1\\\\1\\end{bmatrix}\\},\\; E_1=\\operatorname{Span}\\{\\begin{bmatrix}3\\\\2\\\\1\\end{bmatrix}\\},\\; E_2=\\operatorname{Span}\\{\\begin{bmatrix}7\\\\3\\\\1\\end{bmatrix}\\}",
+  "eig_61j": "\\det(B-\\lambda I) = -(\\lambda+1)^3 = 0,\\quad \\det B = -1 \\neq 0",
+  "null_61j": "B+I = \\begin{bmatrix}-1&0&1\\\\1&1&-1\\\\0&1&0\\end{bmatrix} \\xrightarrow{\\text{rref}} \\begin{bmatrix}1&0&-1\\\\0&1&0\\\\0&0&0\\end{bmatrix},\\quad E_{-1}=\\operatorname{Span}\\{\\begin{bmatrix}1\\\\0\\\\1\\end{bmatrix}\\}",
+  "diag_63e": "X=\\begin{bmatrix}3&0&0\\\\1&3&-1\\\\2&1&1\\end{bmatrix},\\; D=\\operatorname{diag}(1,2,-2),\\; X^{-1}=\\begin{bmatrix}\\frac{1}{3}&0&0\\\\-\\frac{1}{4}&\\frac{1}{4}&\\frac{1}{4}\\\\-\\frac{5}{12}&-\\frac{1}{4}&\\frac{3}{4}\\end{bmatrix}",
+  "pow_63e": "D^6 = 64I_3 + \\operatorname{diag}(-63,0,0) \\implies A_e^6 = \\begin{bmatrix}1&0&0\\\\-21&64&0\\\\-42&0&64\\end{bmatrix}",
+  "inv_63e": "A_e^{-1} = X\\operatorname{diag}\\!\\left(1,\\tfrac{1}{2},-\\tfrac{1}{2}\\right)X^{-1} = \\begin{bmatrix}1&0&0\\\\-\\frac{1}{4}&\\frac{1}{4}&\\frac{3}{4}\\\\\\frac{3}{4}&\\frac{1}{4}&-\\frac{1}{4}\\end{bmatrix}",
+  "rank1_63f": "A_f = \\begin{bmatrix}1\\\\2\\\\3\\end{bmatrix}\\begin{bmatrix}1&2&-1\\end{bmatrix} = u v^T,\\quad \\operatorname{rank}(A_f)=1,\\quad \\lambda = 2,\\,0,\\,0",
+  "diag_63f": "X = \\begin{bmatrix}1&-2&1\\\\2&1&0\\\\3&0&1\\end{bmatrix},\\quad D = \\begin{bmatrix}2&0&0\\\\0&0&0\\\\0&0&0\\end{bmatrix},\\quad A_f = XDX^{-1}",
+  "pow_63f": "D^6 = 32D \\implies A_f^6 = 32A_f = \\begin{bmatrix}32&64&-32\\\\64&128&-64\\\\96&192&-96\\end{bmatrix}",
+  "sing_63f": "\\det A_f = 2\\cdot 0\\cdot 0 = 0 \\implies A_f \\text{ 奇异，无 } A_f^{-1}"
+}

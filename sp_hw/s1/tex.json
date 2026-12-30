@@ -1,0 +1,13 @@
+{
+  "tb1_ea": "E A = \\begin{bmatrix}1&0&0\\\\0&0&1\\\\0&1&0\\end{bmatrix}\\begin{bmatrix}2&1&3\\\\4&2&7\\\\1&3&5\\end{bmatrix} = \\begin{bmatrix}2&1&3\\\\1&3&5\\\\4&2&7\\end{bmatrix} = B",
+  "tb1_af": "A F = \\begin{bmatrix}2&1&3\\\\4&2&7\\\\1&3&5\\end{bmatrix}\\begin{bmatrix}1&0&0\\\\-2&1&0\\\\0&0&1\\end{bmatrix} = \\begin{bmatrix}0&1&3\\\\0&2&7\\\\-5&3&5\\end{bmatrix} = C",
+  "tb1_col": "c_1(AF) = 1\\,a_1 - 2\\,a_2 + 0\\,a_3 \\implies f_1 = \\begin{bmatrix}1\\\\-2\\\\0\\end{bmatrix}",
+  "det_21g": "\\begin{vmatrix}2&0&0&1\\\\0&1&0&0\\\\1&6&2&0\\\\1&1&-2&3\\end{vmatrix} = 1\\cdot\\begin{vmatrix}2&0&1\\\\1&2&0\\\\1&-2&3\\end{vmatrix} = 2(6)+1(-4) = 8",
+  "det_22q4": "\\begin{vmatrix}1&1&1\\\\1&9&c\\\\1&c&3\\end{vmatrix} = \\begin{vmatrix}1&1&1\\\\0&8&c-1\\\\0&c-1&2\\end{vmatrix} = 16-(c-1)^2 = (5-c)(c+3) = 0",
+  "det_22q2b": "\\det B_1 + \\det B_2 = 10 + 10 = 20 \\quad\\neq\\quad \\det(B_1+B_2) = 40",
+  "adj_id": "A\\cdot\\operatorname{adj} A = (\\det A) I_4 \\implies \\det(\\operatorname{adj} A) = (\\det A)^3",
+  "adj_det": "\\det(\\operatorname{adj} A) = 2\\begin{vmatrix}2&1&0\\\\0&1&2\\\\0&0&2\\end{vmatrix} = 8 \\implies \\det A = 2",
+  "adj_inv": "A = 2(\\operatorname{adj} A)^{-1} = \\begin{bmatrix}1&0&0&0\\\\0&4&-1&1\\\\0&-6&2&-2\\\\0&1&0&1\\end{bmatrix}",
+  "pascal_lu": "A = L U = \\begin{bmatrix}1&0&0&0\\\\1&1&0&0\\\\1&2&1&0\\\\1&3&3&1\\end{bmatrix}\\begin{bmatrix}1&1&1&1\\\\0&1&2&3\\\\0&0&1&3\\\\0&0&0&1\\end{bmatrix},\\quad U = L^T",
+  "pascal_det": "\\det A = \\det L\\cdot\\det U = 1\\cdot 1 = 1,\\quad A = L L^T"
+}

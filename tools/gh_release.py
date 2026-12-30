@@ -4,7 +4,7 @@
 用法：
     python tools/gh_release.py [--skip-missing] [--no-proxy] [tag...]
 
-不传 tag 时处理全部 15 个标签（ep1–ep7、spx、sp1–sp7）。
+不传 tag 时处理全部 16 个标签（ep1–ep7、spx、sp1–sp7、sp_hw）。
 Token 运行时从 Git Credential Manager 获取，不打印、不落盘。
 """
 
@@ -64,6 +64,7 @@ SPECS = [
     ("sp5", "期中特别篇 5 · 基、坐标与过渡矩阵", 6, "out/AI娘线性代数课_期中特别篇5_基、坐标与过渡矩阵.mp4", "out/AI娘线性代数课_期中特别篇5_基、坐标与过渡矩阵_720p.mp4", "docs/covers/sp5", "ep/sp5_meta.txt", False, "false"),
     ("sp6", "期中特别篇 6 · 秩与 RREF 反推", 7, "out/AI娘线性代数课_期中特别篇6_秩与RREF反推.mp4", "out/AI娘线性代数课_期中特别篇6_秩与RREF反推_720p.mp4", "docs/covers/sp6", "ep/sp6_meta.txt", False, "false"),
     ("sp7", "期中特别篇 7 · 判断题闪电战与整卷导航", 3, "out/AI娘线性代数课_期中特别篇7_判断题闪电战与整卷导航.mp4", "out/AI娘线性代数课_期中特别篇7_判断题闪电战与整卷导航_720p.mp4", "docs/covers/sp7", "ep/sp7_meta.txt", False, "false"),
+    ("sp_hw", "特别篇 · Leon 建议习题补完篇", 4, "out/AI娘线性代数课_特别篇_Leon建议习题补完篇.mp4", "out/AI娘线性代数课_特别篇_Leon建议习题补完篇_720p.mp4", "docs/covers/sp_hw", "ep/sp_hw_meta.txt", False, "false"),
 ]
 
 SPEC_MAP = {row[0]: row for row in SPECS}
@@ -462,7 +463,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="上传 AI娘线性代数课 GitHub Releases")
     parser.add_argument("--skip-missing", action="store_true", help="跳过本地尚未生成的资产文件")
     parser.add_argument("--no-proxy", action="store_true", help="直连 GitHub，不使用 HTTP/HTTPS 代理")
-    parser.add_argument("tags", nargs="*", help="指定要处理的标签（如 ep1 sp1），省略则处理全部 15 个")
+    parser.add_argument("tags", nargs="*", help="指定要处理的标签（如 ep1 sp1 sp_hw），省略则处理全部 16 个")
     args = parser.parse_args(argv)
 
     target_tags = args.tags if args.tags else [row[0] for row in SPECS]

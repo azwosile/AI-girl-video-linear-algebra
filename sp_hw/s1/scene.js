@@ -41,7 +41,7 @@ export async function setup(R) {
     c6: s('C06'), c6sol: cue('C06', '求出c等于五或者负三'),
     g3: s('G03'), g3sum: cue('G03', '两个行列式相加'), g3cmp: cue('G03', '先加矩阵再求行列式'),
     c7: s('C07'), d2: s('D02'),
-    c8: s('C08'), c8id: cue('C08', '伴随的行列式等于A行列式的三次方'),
+    c8: s('C08'), c8id: cue('C08', '伴随的行列式等于A的行列式的三次方'),
     c9: s('C09'), c9up: cue('C09', '立刻化成上三角'), c9det: cue('C09', '等于二乘四等于八'),
     c10: s('C10'), c10d: cue('C10', 'A的行列式等于二'),
     g4: s('G04'), g4pm: cue('G04', '正负两组解'),
@@ -308,7 +308,7 @@ export async function setup(R) {
     const a = B.win(T.d3 - 0.1, 1e9); if (a <= 0) return;
     B.qhead('s1 第 1–2 章补完 · 核心要点卡', a, C.peri);
     [
-      '① 左乘变行、右乘变列：AF 第 j 列是 A 各列按 F 第 j 列的线性组合',
+      '① 左乘对应初等行变换：AF 第 j 列是 A 各列按 F 第 j 列的线性组合',
       '② 行列式审题看竖线：det B₁ + det B₂ 与 det(B₁ + B₂) 不可混淆',
       '③ 伴随反求原阵：先由 det(adj A) = (det A)ⁿ⁻¹ 定号，再算 A = (det A)(adj A)⁻¹',
       '④ 帕斯卡矩阵无行交换 LU 分解得 U = Lᵀ，三角主元全 1 ⇒ det A = 1',
